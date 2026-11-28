@@ -1,0 +1,60 @@
+Slow poison
+100  // initial energy
+5  // number of lives
+7  // number of rows
+19  // number of columns
+WWWWWWWWWWWWWWWWWWW   // row 1
+W!W!W!W   W!W!W!W!W   // row 2
+WW!W!W $$$ W!W!W!WW   // row 3
+E      PPP        *   // row 4
+WW!W!W $$$ W!W!W!WW   // row 5
+W!W!W!W   W!W!W!W!W   // row 6
+WWWWWWWWWWWWWWWWWWW   // row 7
+data/music/loop7.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-21.dat
+40  // number of epidemics
+20  // max number of microbes per epidemic
+M-MM-MMM* 0  // epidemic 1
+M-MM-MMMN* 0  // epidemic 2
+SMM-SMMM-SMMN* 0  // epidemic 3
+SMMSMMMSMMN* 0  // epidemic 4
+SMMSMMMSMMN* 0  // epidemic 5
+SSMMSSMMSSNN* 0  // epidemic 6
+SSMMSSMMSSNN* 0  // epidemic 7
+oooooooooooo* 0  // epidemic 8
+OOOOOOOOOOOO* 0  // epidemic 9
+MMMMMMMMMMMM* 0  // epidemic 10
+SSSSSSSSSSSS* 0  // epidemic 11
+BMMMMBMMMMB* 0  // epidemic 12
+oooooooooooo* 0  // epidemic 13
+OOOOOOOOOOOO* 0  // epidemic 14
+MMMMMMMMMMMM* 0  // epidemic 15
+SSSSSSSSSSSS* 0  // epidemic 16
+BMMMMBMMMMB* 0  // epidemic 17
+oooooooooooo* 0  // epidemic 18
+OOOOOOOOOOOO* 0  // epidemic 19
+MMMMMMMMMMMM* 0  // epidemic 20
+SSSSSSSSSSSS* 0  // epidemic 21
+BMMMMBMMMMB* 0  // epidemic 22
+oooooooooooo* 0  // epidemic 23
+OOOOOOOOOOOO* 0  // epidemic 24
+MMMMMMMMMMMM* 0  // epidemic 25
+SSSSSSSSSSSS* 0  // epidemic 26
+BMMMMBMMMMB* 0  // epidemic 27
+oooooooooooo* 0  // epidemic 28
+OOOOOOOOOOOO* 0  // epidemic 29
+MMMMMMMMMMMM* 0  // epidemic 30
+SSSSSSSSSSSS* 0  // epidemic 31
+BMMMMBMMMMB* 0  // epidemic 32
+oooooooooooo* 0  // epidemic 33
+OOOOOOOOOOOO* 0  // epidemic 34
+MMMMMMMMMMMM* 0  // epidemic 35
+SSSSSSSSSSSS* 0  // epidemic 36
+BMMMMBMMMMB* 0  // epidemic 37
+oooooooooooo* 0  // epidemic 38
+OOOOOOOOOOOO* 0  // epidemic 39
+BBBBNNNNSSSSSSSS* 0  // epidemic 40

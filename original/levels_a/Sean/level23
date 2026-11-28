@@ -1,0 +1,67 @@
+Alive For a Minute
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+W   EW   W   W    // row 1
+  W  W W W W *    // row 2
+ W WWW W   W      // row 3
+  WWWW WWWWWWW    // row 4
+W  WWW   W    W   // row 5
+ W WWWWW WWW  W   // row 6
+   WWWWW          // row 7
+W WWWWWWWWWWWW    // row 8
+W                 // row 9
+data/music/loop10.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+45  // number of epidemics
+30  // max number of microbes per epidemic
+MMMM-MMMM*  // epidemic 1
+MM-MMM-SMN*  // epidemic 2
+CSMMMMMN*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+ooOOooOOooOOooOO*  // epidemic 62
+BBBFFFUUUBBBFFFUFB*  // epidemic 39
+ooooOOOYYYYYY*  // epidemic 21
+UUUUBUUUBBUUUUUBBB*  // epidemic 30
+UUUfffFFFUUUUfffFF*  // epidemic 45
+ooOCooOOooOOooYY*  // epidemic 74
+MNfMNfMNfMNfSSSSffF*  // epidemic 71
+ooOOooOOooOOooYY*  // epidemic 25
+UUUUBUUUBBUUUUUBBB*  // epidemic 34
+UUUUBUUUBBUUUUUBBB*  // epidemic 63
+SBMNSMNM*  // epidemic 6
+BBBMMMMNNNNBB*  // epidemic 20
+ffffffUUUUUUUUUU*  // epidemic 49
+BBBBBooooooOOOYY*  // epidemic 50
+CSSSSSSSCSSSSSSSSS*  // epidemic 78
+MNfMNfMNfMNfSSSSffF*  // epidemic 44
+SSSSSSSSSXY*  // epidemic 8
+FFFCCFFFFYZYZCCFFF*  // epidemic 80
+MMffMMffMMMfffMMfF*  // epidemic 42
+MNfMNfMNfMNfSSSSffF*  // epidemic 67
+ooOOooOOooOOooOO*  // epidemic 70
+BBBBBooooooOOOOO*  // epidemic 54
+BBBBBooooooOOOOO*  // epidemic 58
+ooOOooOOooOOooOY*  // epidemic 76
+CNfMNfMNfMNfSSSSffF*  // epidemic 64
+MMMMMMCMMMM*  // epidemic 13
+UUUUBUUUBBUUUUUBBB*  // epidemic 24
+BBMMMMNN--*  // epidemic 12
+ooOOooOOooOOooOO*  // epidemic 60
+UUUUBUUUBBUUUUUBBB*  // epidemic 26
+UUUfffFFFUUUUfffFF*  // epidemic 65
+MNfMNfMNfMNfSSSSffF*  // epidemic 77
+BBBFFFUUUBBBFFFUFB*  // epidemic 46
+fffffffffffffffffF*  // epidemic 36
+BBBMMMMNN--*  // epidemic 15
+MMNMMNMMNMMNMMXMMN*  // epidemic 52
+ooOOooOOooOOooOO*  // epidemic 29
+MMMMMMMMMMMMMMMMMM*  // epidemic 47
+ffffFFFFFFFUUUUUU*  // epidemic 55
+BBBFFFUUUBBBFFFUFB*  // epidemic 66

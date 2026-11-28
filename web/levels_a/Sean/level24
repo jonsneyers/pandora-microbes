@@ -1,0 +1,29 @@
+Too Easy
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+                  // row 1
+    E PP     *    // row 2
+      PP          // row 3
+    E  P          // row 4
+       P          // row 5
+       PPPPP      // row 6
+          E       // row 7
+ E     E          // row 8
+                  // row 9
+data/music/loop16.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+7  // number of epidemics
+30  // max number of microbes per epidemic
+MMMM-MMMM*  // epidemic 1
+MM-MMM-SMN*  // epidemic 2
+MMNMMNMMNMMXXXXMMN*  // epidemic 41
+MMMMMMMMMMM*  // epidemic 39
+BBMMMMMNNMMMNN*  // epidemic 35
+ffffffUUUUUUUUUU*  // epidemic 53
+BBBFFFUUUBBBFFFUFB*  // epidemic 46

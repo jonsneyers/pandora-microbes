@@ -1,0 +1,17 @@
+TReticulocyte
+]bigO.png
+!O
+
+LThis unit attracts microbes.
+LIt can be used to manipulate
+Lthe path of microbes.
+
+
+TErythrocyte
+]bigS.png
+
+!OS
+
+LErythrocytes attract, and
+Lthey also slowly regenerate
+Land deal more damage.

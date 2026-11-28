@@ -1,0 +1,42 @@
+Viruses are dangerous
+200 // initial gold
+5   // nb lives
+13  // rows
+18  // columns
+             ..   
+ E ..        .. E 
+   ..        ..   
+.....        .... 
+.....        .... 
+                  
+         *        
+                  
+ ....        .....
+ ....        .....
+   ..        ..   
+ E ..        .. E 
+   ..             
+data/music/loop5.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-1.dat
+16   // number of waves
+20  // max number of enemies per wave
+MMMMMMMMMM*
+MMMN-MMMN-MMMMNN*
+SSMM-SSMM-SSSSN*
+SSSSSSSSSN*
+oooooooooO*
+ooOooff*
+ooOooOooOO*
+MMfMMfMMff*
+ffffffffff*
+fB-fB-fB-NB*
+fffNBSSSSSSN*
+ooooO-ooooO*
+fffffffffffff*
+MMMMMBBMMM*
+ffffffSSSSSBB*
+ffBBffBBffBB*

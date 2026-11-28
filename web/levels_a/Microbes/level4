@@ -1,0 +1,78 @@
+Poison them! (but not yourself)
+400 // initial gold
+10   // nb lives
+14  // rows
+19  // columns
+                   
+ E   PPPPPPPPPP    
+        PPPPPPPP   
+           PPPP    
+                   
+                   
+                   
+                   
+                   
+  PPPPP            
+   PPPPPPP         
+     PPPPPPP        
+                 * 
+                   
+data/music/loop5.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-14.dat
+50 // number of waves
+20  // max number of enemies per wave
+M-MM-MMM*
+MM-MMM-SMM*
+SMMMMMMM*
+SSSM-SSSM*
+SSSSSMMMN*
+SBMNSMNM*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BUBUBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+UUUUMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+UUUUMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBffMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ffffFFffffFFFF*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+UUUUMMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+UUUUMMMNN--*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+BBBMMMMNNffFF*

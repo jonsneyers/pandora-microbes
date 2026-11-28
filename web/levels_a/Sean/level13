@@ -1,0 +1,52 @@
+Long Road
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+''''WWWWWW   WW   // row 1
+'WW''' 'WW   *W   // row 2
+  WWWWW''W WWWW   // row 3
+W   WWWW'W  WWW   // row 4
+WWW   WW'WW  WW   // row 5
+WWWWW WW'WW       // row 6
+WWWWW WW'WWWWW'   // row 7
+WWWWWEWW WWWWW'   // row 8
+WWWWWWWW'''''''   // row 9
+data/music/loop12.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+30  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+BBSSSSS*  // epidemic 37
+ffffffffFFF*  // epidemic 30
+BSSSSSSSSSSS*  // epidemic 48
+SSSSSSSSSSS*  // epidemic 8
+MMMMMMMMMMM--*  // epidemic 71
+BBMMMMMNNMMMNN*  // epidemic 35
+BBMMMMMNNMMMNN*  // epidemic 27
+ffffffffFFF--*  // epidemic 70
+ooooooooooo---*  // epidemic 65
+MM-B-SS-MM*  // epidemic
+MMMMMMMMMMM*  // epidemic 23
+BSSSSSSSSSSS*  // epidemic 40
+SSSSSSSSSSS*  // epidemic 56
+ooooooooooo*  // epidemic 33
+MMMMMMMMMMM*  // epidemic 55
+oOoOoOoOoOOO*  // epidemic 42
+ffffffffFFF*  // epidemic 14
+UUUUUUUUUUU*  // epidemic 28
+oOoOoOoOoOOO*  // epidemic 34
+MMMMMMMMMMM--*  // epidemic 63
+ooooooooooo*  // epidemic 25
+BBBBBUUUUU-----*  // epidemic 73
+SSSSSSSSSSfffNNN--*  // epidemic 74
+ffffffffFFF*  // epidemic 22

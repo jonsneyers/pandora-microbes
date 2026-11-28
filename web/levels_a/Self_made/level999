@@ -1,0 +1,97 @@
+Level title
+200 // initial Gold
+10  // nb lifes
+9  // rows
+15  // columns
+               
+             * 
+               
+               
+               
+               
+               
+ E             
+               
+data/music/loop4.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+75 //number of waves
+30 //max number of enemies per wave
+MMM-MMM*
+MM-MMM-SMM*
+SMMMMMMM*
+SSSM-SSSM*
+SSSSSMMMN*
+SBMNSMNM*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+BoOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+BSSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+BBMMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+BSSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+BBMMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+BSSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+BBMMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+BSSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+BBMMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS-----*
+ffffffffFFF-*
+MMMMMMMMMMM--*
+SSSSSSSSSSS--*
+ooooooooooo---*
+oOoOoOoOoOOO----*
+MMMMMNNMMMNN--*
+UUUUUUUUUUU--*
+BSSSSSSSSS---*
+ffffffffFFF--*
+MMMMMMMMMMM--*
+SSSSSSSSSSS--*
+BBBBBUUUUU-----*
+SSSSSSSSSSfffNNN--*
+SSSSSSSSSSfffFFNNN*

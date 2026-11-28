@@ -1,0 +1,35 @@
+Survival
+100 // initial gold
+10   // nb lives
+7  // rows
+18  // columns
+                  
+                  
+WWWW   WWWW   WWWW
+E  ....    ....  *
+WW WWWWWWWWWWWW WW
+   W          W   
+        WW        
+data/music/loop6.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-1.dat
+15  // number of waves
+20  // max number of enemies per wave
+M-MM-MMMN*
+MM-MMM-SMMN*
+MMo-MMooMooo*
+SoSoSoSoSoS*
+oOoOoOoOoOoO*
+B-B-BB-BBB----*
+MfMfMfMfMF*
+oMfoMfONfONfF*
+BfMfBfOfB-*
+BNOBNOBNBOO*
+B-B-BB-BBB----*
+MfMfMfMfMF*
+oMfoMfONfONfF*
+BfMfBfOfB-*
+BNOBNOBNBOOffFFF*

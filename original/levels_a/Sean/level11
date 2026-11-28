@@ -1,0 +1,42 @@
+Before They Get There
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+EEEW     W        // row 1
+   W   W W   *    // row 2
+ WWW   W W        // row 3
+ WWWWW W W        // row 4
+ WWWWW W W        // row 5
+   WWW W W        // row 6
+WW WWW W W        // row 7
+   WWW W W        // row 8
+       W          // row 9
+data/music/loop14.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+20  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+ffffffffFFF*  // epidemic 22
+MMMMMMMMMMM*  // epidemic 23
+oOoOoOoOoOOO*  // epidemic 34
+BBMMMMMNNMMMNN*  // epidemic 35
+UUUUUUUUUUU*  // epidemic 36
+BBSSSSS*  // epidemic 37
+ffffffffFFF*  // epidemic 38
+MMMMMMMMMMM*  // epidemic 39
+BSSSSSSSSSSS*  // epidemic 40
+ooooooooooo*  // epidemic 41
+oOoOoOoOoOOO*  // epidemic 42
+BBMMMMMNNMMMNN*  // epidemic 43

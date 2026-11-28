@@ -1,0 +1,45 @@
+Radiation
+200  // initial energy
+10  // number of lives
+12  // number of rows
+18  // number of columns
+          ''''''''   // row 1
+           $$$$$$'   // row 2
+  .  $    P$''''''   // row 3
+ ... $P   P$'$$$$$   // row 4
+ . . $P   P$''''''   // row 5
+ ... $P   P$$$$$$'   // row 6
+  .  $PPPPP$''''''   // row 7
+     $$$$$$$'$$$$$   // row 8
+           $''''''   // row 9
+   .. ..   $$$$$$'   // row 10
+E                *   // row 11
+                     // row 12
+data/music/loop9.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-31.dat
+20  // number of epidemics
+18  // max number of microbes per epidemic
+M-M-MM-MM-MMM-MMM*  // epidemic 1
+MMMN-MMMN-MMMMMNN*  // epidemic 2
+MMNMMNMMNMMMMMNNN*  // epidemic 3
+MMMX-MMMX-MMX-MXX*  // epidemic 4
+XMXMXMXMXMXMXMXMX*  // epidemic 5
+XMXMXMXMXMXMXMXMX*  // epidemic 6
+SSSSSSSSSSSSSSSSZ*  // epidemic 7
+SZSZSZSZSZSZSZSZZ*  // epidemic 8
+BZZZBZZZZZZZZZZZZ*  // epidemic 9
+XXXZZZXXXZZZXXXZZ*  // epidemic 10
+XXXXXXXXXXXXXXXXX*  // epidemic 11
+ZZZZZZZZZZZZZZZZZ*  // epidemic 12
+BMMMMMMMMMMMMMMMN*  // epidemic 13
+ooooooooooooooooO*  // epidemic 14
+ooooooooooooOoOoO*  // epidemic 15
+ooOOooOOooOOooOOO*  // epidemic 16
+oOoOoOoOoOoOoOoOO*  // epidemic 17
+XOXOXOXOXOXOXOXOX*  // epidemic 18
+OOOOOOOOOOOOOOOOO*  // epidemic 19
+BXXXXBXXXXBXXXXZZ*  // epidemic 20

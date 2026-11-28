@@ -1,0 +1,31 @@
+Welcome!
+200 // initial gold
+10   // nb lives
+13  // rows
+13  // columns
+             
+ E           
+             
+             
+             
+             
+             
+             
+             
+             
+             
+           * 
+             
+data/music/happy.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-01.dat
+5  // number of waves
+20  // max number of enemies per wave
+M-MM-MMM*
+MM-MMM-SMM*
+SMMMMMMM*
+SSSM-SSSM*
+SSSSSMMMN*

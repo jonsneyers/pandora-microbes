@@ -1,0 +1,39 @@
+Behind the membrane again
+100 // initial gold
+10   // nb lives
+11  // rows
+15  // columns
+               
+ E     ....    
+      .....    
+ E   ....      
+    ....WWW    
+ E  .....*     
+    ....WWW    
+ E   ....      
+      .....    
+ E     ....    
+               
+data/music/loop2.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-tutorial.dat
+15  // number of waves
+20  // max number of enemies per wave
+M-M-MM-MMM*
+MM-MMM-MMMM*
+MMMMMMMMMMMMM*
+SSSSSSSSSSSSS*
+UUUUUUUUUUUUU*
+MUMMooo--MUMMooN--*
+MN-oN-N-*
+oMoMoMoMoMoM*
+MoMoMoMoMoMo*
+oooooooooooO--*
+ooO-ooO-OONN*
+SUOSUOSUOSUOONN*
+MB-MB-MB-MBB-BBB*
+UBUBUBUBUBUBUBUB*
+OUBOUBOUBNBNBNB*

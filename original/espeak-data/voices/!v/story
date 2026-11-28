@@ -1,0 +1,26 @@
+language variant
+name story
+gender female
+
+pitch 180 380
+flutter 2
+roughness 7
+
+formant 0 115  80 150
+formant 1 120  80 180
+formant 2 100  70 150  150
+formant 3 115  70 150
+formant 4 110  80 150
+formant 5 110  90 150
+formant 6 105  80 150
+formant 7 110  70 150
+formant 8 110  70 150
+
+
+stressAdd -10 -10 0 -20 0 0 60 80
+
+echo 100 40
+
+voicing 100
+consonants 110 120
+

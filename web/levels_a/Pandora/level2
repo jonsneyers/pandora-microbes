@@ -1,0 +1,56 @@
+Ash cloud
+391  // initial energy
+10  // number of lives
+13  // number of rows
+13  // number of columns
+*.          *   // row 1
+   ... ..   .   // row 2
+  .      .      // row 3
+ .   w w  .     // row 4
+ .  w   w .     // row 5
+ . w  wPw       // row 6
+   w wEPw .     // row 7
+ . w  ww  .     // row 8
+ .       .      // row 9
+ .   ww..   .   // row 10
+  .        .    // row 11
+.  ... ....     // row 12
+*           *   // row 13
+data/music/loop12.ogg
+data/sounds/
+data/pandora-tiles.png
+data/pandora-bg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+30  // number of epidemics
+10  // max number of microbes per epidemic
+FFFG-FFFG*  // epidemic 1
+FFFG-FFFG*  // epidemic 2
+GGHGGGHGG*  // epidemic 3
+GGHGGGG-*  // epidemic 4
+GGHGGGGGH*  // epidemic 5
+GGGGGGGGG*  // epidemic 6
+GFGHFGFHG*  // epidemic 7
+HGHGHGHG*  // epidemic 8
+GGGGGFFF*  // epidemic 9
+GGGGGGFFF*  // epidemic 10
+HFHHGGGGHF  // epidemic 11
+HGHGGFHGFF  // epidemic 12
+HGHFFFGGHF  // epidemic 13
+HGHHFHGGHF  // epidemic 14
+GFGGGFGGFF  // epidemic 15
+GGFGFFGGHF  // epidemic 16
+GGFGFFGGHF  // epidemic 17
+GGFFFGFGFF  // epidemic 18
+HHFHHFHGHF  // epidemic 19
+HHHHHHHFHF  // epidemic 20
+HHFHFHFGFF  // epidemic 21
+HHHHHHFGHF  // epidemic 22
+GGGFGFGGFF  // epidemic 23
+HFHFHHHGHF  // epidemic 24
+FGFGGFGGFF  // epidemic 25
+HFHHFHFGHF  // epidemic 26
+GGGFGFGGHF  // epidemic 27
+HHFHHFHGFF  // epidemic 28
+FGGFGGFGHF  // epidemic 29
+GGFGFFGFGF  // epidemic 30

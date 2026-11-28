@@ -1,0 +1,32 @@
+Intense
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+   WWWWWW         // row 1
+   WWWWWW    *    // row 2
+EEEWWWWWW         // row 3
+EEEWWWWWW         // row 4
+WW WWWWWW         // row 5
+WW WWWWWW         // row 6
+WW WWWWWW   ...   // row 7
+WW WWWWWW   ...   // row 8
+WW                // row 9
+data/music/loop16.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+10  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+MMMMMMMMMMM--*  // epidemic 6
+SSSSSSSSSSS--*  // epidemic 7
+BBBBBUUUUU-----*  // epidemic 8
+SSSSSSSSSSfffNNN--*  // epidemic 9
+SSSSSSSSSSfffFFNNN*  // epidemic 10

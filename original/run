@@ -1,0 +1,68 @@
+#!/bin/bash
+
+notify-send -u normal "Microbes!" "Starting Pandora Microbes..." -i `pwd`/icon.png
+
+#export LD_LIBRARY_PATH="./:/usr/lib:/lib"
+export LD_LIBRARY_PATH="./:/lib/.debug:/usr/lib/.debug:/usr/lib:/lib"
+export SDL_VIDEODRIVER=omapdss
+export SDL_AUDIODRIVER=alsa
+#export SDL_AUDIODRIVER=disk
+#export SDL_DISKAUDIOFILE=/tmp/sound.raw
+#export SDL_DISKAUDIODELAY=87
+#export SDL_AUDIODRIVER=none
+#export SDL_OMAP_VSYNC=1
+
+NUB0=`cat /proc/pandora/nub0/mode`
+NUB1=`cat /proc/pandora/nub1/mode`
+#echo absolute > /proc/pandora/nub0/mode
+#echo absolute > /proc/pandora/nub1/mode
+/usr/pandora/scripts/op_nubchange.sh absolute absolute
+
+if ( [[ ! -a ./levels/version ]] || [[ `cat ./levels/version` -lt 107 ]] )
+then
+  if [[ -d ./levels ]]
+  then
+    echo "Removing outdated levels"
+    rm -rf ./levels/0
+    rm -rf ./levels/1
+    rm -rf ./levels/2
+    rm -rf ./levels/4
+    rm -rf ./levels/5
+    rm -rf ./levels/6
+    rm -rf ./levels/7
+    rm -rf ./levels/8
+    rm -rf ./levels/old
+    mkdir -p ./levels/Self_made
+    cp -n ./levels/3/* ./levels/Self_made
+    rm -rf ./levels/3
+  fi
+  echo "Copying levels to appdata"
+  mkdir -p replays/
+  mkdir -p levels/
+  cp -r levels_a/* levels/
+fi
+
+
+#./my_score &
+
+ulimit -c unlimited
+#valgrind -v --leak-check=full --show-reachable=yes --log-file=vgreport ./microbes
+#valgrind -v --leak-check=no --log-file=vgreport ./microbes
+#valgrind -v --log-file=vgreport ./microbes
+#date >> output
+if time ./microbes
+#2> errors
+then
+./my_score
+notify-send -u normal "Bye bye!" "Thanks for playing Pandora Microbes!" -i `pwd`/icon.png
+else
+notify-send -u normal "Sorry!" "Pandora Microbes unexpectedly crashed! Please submit a bug report." -i `pwd`/icon.png
+fi
+#gdb ./microbes core
+#./microbes
+
+echo $NUB0 > /proc/pandora/nub0/mode
+echo $NUB1 > /proc/pandora/nub1/mode
+
+rm /tmp/microbes_tmp.wav
+

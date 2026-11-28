@@ -1,0 +1,55 @@
+Purple Tint of Death
+666  // initial energy
+10  // number of lives
+12  // number of rows
+16  // number of columns
+E ww   ww   ww E   // row 1
+  ww   PP   ww     // row 2
+  ww  .  .  ww     // row 3
+       ..          // row 4
+    . *..* .       // row 5
+wwwP ..  .. Pwww   // row 6
+wwwP ..  .. Pwww   // row 7
+    . *..* .       // row 8
+       ..          // row 9
+  ww  .  .  ww     // row 10
+  ww   PP   ww     // row 11
+E ww   ww   ww E   // row 12
+data/music/nubs_song.ogg
+data/sounds/
+data/pandora-tiles.png
+data/pandora-bg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+30  // number of epidemics
+10  // max number of microbes per epidemic
+FFFG-FFFG*  // epidemic 1
+FFFG-FFFG*  // epidemic 2
+GGHGGGHGG*  // epidemic 3
+GGHGGGG-*  // epidemic 4
+GGHGGGGGH*  // epidemic 5
+GGGGGGGGG*  // epidemic 6
+GFGHFGFHG*  // epidemic 7
+HGHGHGHG*  // epidemic 8
+GGGGGFFF*  // epidemic 9
+GGGGGGFFF*  // epidemic 10
+HFHHGGGGHF  // epidemic 11
+HGHGGFHGFF  // epidemic 12
+HGHFFFGGHF  // epidemic 13
+HGHHFHGGHF  // epidemic 14
+GFGGGFGGFF  // epidemic 15
+GGFGFFGGHF  // epidemic 16
+GGFGFFGGHF  // epidemic 17
+GGFFFGFGFF  // epidemic 18
+HHFHHFHGHF  // epidemic 19
+HHHHHHHFHF  // epidemic 20
+HHFHFHFGFF  // epidemic 21
+HHHHHHFGHF  // epidemic 22
+GGGFGFGGFF  // epidemic 23
+HFHFHHHGHF  // epidemic 24
+FGFGGFGGFF  // epidemic 25
+HFHHFHFGHF  // epidemic 26
+GGGFGFGGHF  // epidemic 27
+HHFHHFHGFF  // epidemic 28
+FGGFGGFGHF  // epidemic 29
+GGFGFFGFGF  // epidemic 30

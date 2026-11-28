@@ -1,0 +1,34 @@
+#!/bin/bash
+
+## find name
+#head -n 14 savefile | tail -n 1
+
+if iwconfig 2>/dev/null | grep -q Link; then
+
+silver=0
+gold=0
+
+echo "Computing highscore..."
+
+for i in levels/Microbes*/scores* levels/Tutorial/scores*
+do
+silver=$(($silver+`./hiscores-tool 0 $i`))
+gold=$(($gold+`./hiscores-tool 1 $i`))
+done
+
+score=$(($silver+$gold))
+
+if [ ! -f score ]; then
+echo 0 > score
+fi
+
+if [ "$score" -gt "`cat score`" ]; then
+  echo "Uploading new highscore ($score)..."
+  notify-send -u normal "Microbes!" "You have a new highscore: $score stars! Uploading score..." -i `pwd`/icon.png
+  ./sc so push microbes pandora $score
+fi
+echo $score > score
+
+else
+echo "No connection, not uploading highscore"
+fi

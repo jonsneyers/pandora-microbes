@@ -1,0 +1,37 @@
+Watch out for berserkers!
+100 // initial gold
+10   // nb lives
+12  // rows
+17  // columns
+                 
+ E WW E W E WW E 
+   WW   W   WW   
+   WW   W   WW   
+   WW   W   WW   
+        W        
+        W        
+                 
+                 
+                 
+        *        
+                 
+data/music/loop4.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-tutorial.dat
+12  // number of waves
+20  // max number of enemies per wave
+MMMMMMMMMN*
+MoMoMoMoMoMoMoMoMB*
+MMMMMMMMMB*
+MoMoMoMoMoMoMoMoMOB*
+MMBMMBMMB*
+MBMMMBMMMBMMN*
+BMMBMMBMMBMMBB*
+MMMNMMMMNNNN*
+MMMMMMMMMMMMMM*
+MMMMMMMMMMMMMM*
+MBMBMBMBMBMB*
+BBNBBNBBBB*

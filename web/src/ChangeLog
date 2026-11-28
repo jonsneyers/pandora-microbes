@@ -1,0 +1,158 @@
+
+Version 1.0.2, changes since 1.0 final
+
+- total star count and C4A highscores
+- key changes:
+    S,H,C,P -> shift,F1,backspace,0
+    (all letter keys can now be used as building shortcuts)
+    , and . for speed /2 and x2
+- various small bugfixes
+
+
+Version 1.0 final, changes since 1.0rc6
+
+- R1 highscores in main menu
+- various small tweaks and bugfixes
+
+
+Version 1.0rc6, changes since 1.0rc5:
+
+- bugfixes
+- new microbes: Cancer cells (regenerate and multiply,
+    and change your boosters into damagers)
+- new unit: Mitochondrion (produces energy)
+- minor changes:
+    - pause (non-building) now allows you to see the whole map
+    - big mast cells easier to distinguish from mast cells
+    - in the menu, only B confirms; A goes back (more like in-game)
+    - stars indicate current difficulty settings when "Play level" is selected
+
+
+Version 1.0rc5, changes since 1.0rc4:
+
+- bugfixes (a.o. replay determinism)
+- shortcut build keys (a-z except s,p,c)
+- wave source infection area can be configured in level editor
+- gradual unlocking of the techtree
+- briefings: help screens to explain new types of microbes and units
+
+
+
+Version 1.0rc4, changes since 1.0rc3:
+
+- guihints
+- new units: memory cells (and plasma cells), basophils,
+    intermediate versions of basophil/neutrophil/eosinophil
+- For advanced players, there are fast building shortcuts
+which work as follows: press B and hold it, then press
+dpad up (or down, left, right) to instant build the first
+(or last, second, penultimate) unit in the menu. This allows
+you to rapidly build advanced units, e.g. hold B, press
+up, up, right, up, and release B to build an Eosinophil.
+(thanks to Christoph.Krn for the suggestion)
+- Level editor: hold X,Y to "paint"
+(thanks to b_o_b for the suggestion)
+- dpad auto-repeat
+
+
+Version 1.0rc3, changes since 1.0rc2:
+
+- highscores!
+- break between waves (depending on difficulty)
+- more help screens: unit tree, controls
+- mutated microbes, they learned how to avoid your attacks
+- replays
+
+
+Version 1.0rc2, changes since 0.8:
+
+- various minor bugfixes, a.o.
+    - memleaks fixed
+    - flickering pause screen fixed
+    - menu inconsistencies (e.g. level previews)
+    - level editor glitches
+- some minor improvements:
+    - splash screen instead of "Loading..."
+    - rounded tile blitting in level previews
+    - future-proof savefile format
+    - option to have no menu background
+- level previews for level -2, -1, +1, +2
+- new levels
+- new music
+
+
+Version 0.8, changes since 0.7:
+
+- level editor!
+- new microbe graphics (you can now see their direction)
+- some gameplay changes:
+    - speeding up gives some energy bonus
+    - obstacles now act as a shield, protecting units behind it
+        (Big Obstacle and Lysozyme only)
+- new terrain types:
+    - blocking wall (blocks your attacks)
+    - protecting wall (blocks microbe attacks)
+    - solid wall (blocks all attacks)
+    - microbe safe path (microbes cannot be hurt here)
+
+
+Version 0.7, changes since 0.6:
+
+- wobbly effect when you lose lives or units
+- performance improvements
+- multiple defend spots
+- next enemy spawn visible
+- rounded tile blitting
+- code support for blocking walls
+
+
+Version 0.6, changes since 0.5:
+
+- speech
+- story and credits
+- configurable graphics detail
+- transparent overlay effect
+
+
+Version 0.5, changes since 0.4:
+
+- menu performance improvement
+- 1..9 speed setting
+- nub support
+- right nub tower aiming
+- current wave indicator
+
+
+Version 0.4, changes since 0.3:
+
+- first beta release
+- touchscreen support
+- new units: Megakaryoblast, Promegakaryocyte, Lymphoblast,
+  Prolymphocyte, Lymphocyte, Lysozyme, Reticulocyte, Erythrocyte
+- difficulty settings
+
+
+Version 0.3, changes since 0.2:
+
+- manual healing (Y) and destroying of units (X)
+- building with confirmation
+- HP bars on damaged units
+- configurable volume settings
+- new units: Small obstacle, Big obstacle, Strong Eosinophil,
+    Big Mast Cell, Megakaryocyte, Thrombocytes, Dendritic cells
+- new terrain: microbe path, microbe no-go
+
+
+Version 0.2, changes since 0.1:
+
+- de-harcoding of terrain, units and microbes
+- unit tech tree
+- new units: Neutrophil, Mast cell
+- new terrain: poison
+- level packs
+- build menu
+
+
+Version 0.1:
+
+- very first alpha release

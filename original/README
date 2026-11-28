@@ -1,0 +1,80 @@
+
+Pandora Microbes 1.0 (DragonBox compo release)
+====================
+
+Keys: (in-game)
+
+dpad:             move selection cursor
+left nub:         move selection cursor fast
+B:                Build or upgrade unit
+A:                exit build menu (Abort)
+Y:                heal unit
+X:                destroy unit
+F1:               help
+SHIFT:            speed toggle (1x, 3x, 9x)
+, / .:            speed decrease/increase (1x, 2x, 4x, 8x)
+1 .. 9:           change speed as long as the key is held
+0 or START:       pause
+ESC or SELECT:    exit (or go to in-game menu)
+PANDORA button:   minimize game (SZ >= 1.51 only)
+shoulder buttons: change unit mode
+right nub:        move unit focus area
+BACKSPACE:        center unit focus
+SPACE:            toggle microbe path display
+
+For advanced players, there are fast building shortcuts
+which work as follows: press B and hold it, then press
+dpad up (or down, left, right) to instant build the first
+(or last, second, penultimate) unit in the menu. This allows
+you to rapidly build advanced units, e.g. hold B, press
+up, up, right, up, and release B to build an Eosinophil.
+
+You can also bind keyboard letter keys to building shortcuts.
+Select a unit, then press a key to assign a shortcut.
+Press the same key again to unassign the shortcut.
+
+
+In most menus, you can use the following keys:
+
+    B or ENTER:       Confirm
+    dpad left/right:  Change value
+    Y,X:              Change value quickly
+    A or SELECT:      Back to previous menu
+    right shoulder:   Show highscores (as long as the button is held)
+
+
+Level editor keys:
+
+  Map editor:
+    B:   Terrain select menu
+    A:   Exit terrain select menu
+    Y:   Build currently selected terrain here
+    X:   Clear tile
+    hold Y or X and use dpad/left nub to "paint" or "erase"
+
+  Microbe epidemics editor:
+    A,B: Change microbe type
+    Y:   End epidemic at this point
+    X:   Clear microbe (useful to add some delay)
+    shoulder buttons: Select infection area for this wave
+
+  Level metadata menu:
+    - set size with A,B (width) and X,Y (height)
+    - to change the level title just type
+
+
+
+Sound & Music:
+
+   Pandora Microbes uses ALSA for sound output, so it should
+   work together with other ALSA music players, e.g. if you
+   want to listen to your own music while playing the game.
+   Of course you might want to disable the game music :)
+   If it cannot open ALSA sound (probably because a non-ALSA
+   application already uses the sound device), it will proceed
+   without any sound.
+
+
+Credits:
+
+   See in-game credits.

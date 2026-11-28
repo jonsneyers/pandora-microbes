@@ -1,0 +1,44 @@
+Just like real life
+75  // initial energy
+1  // number of lives
+14  // number of rows
+4  // number of columns
+E      // row 1
+       // row 2
+       // row 3
+   E   // row 4
+       // row 5
+       // row 6
+       // row 7
+       // row 8
+       // row 9
+       // row 10
+       // row 11
+       // row 12
+       // row 13
+   *   // row 14
+data/music/loop12.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+17  // number of epidemics
+20  // max number of microbes per epidemic
+S-S-S-S-S-MMMMMMMMMM  // epidemic 1
+SSSSSSSS*  // epidemic 2
+SSMMMMMN*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+BMMMMNN--*  // epidemic 9
+MMMMMMMMMMM*  // epidemic 10
+SSSSSSSSSSS*  // epidemic 11
+BBMMMMNN--*  // epidemic 12
+MMMMMMMMMMM*  // epidemic 13
+SSSSSSSSSSS*  // epidemic 14
+BBBMMMMNN--*  // epidemic 15
+BfBFBFB--ffFFFF--fff  // epidemic 16
+BSBSBSBSBSBSBSBSBSBS  // epidemic 17

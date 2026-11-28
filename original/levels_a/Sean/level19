@@ -1,0 +1,57 @@
+Battlements
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+ EWWWWWWWWWWW     // row 1
+ WW   WW    W*    // row 2
+    W    W  W     // row 3
+WWWWWWWWWWW W     // row 4
+            W     // row 5
+ WWWWWWWWWWWW W   // row 6
+  W W W W W W     // row 7
+ WWWWWWWWWWWWW    // row 8
+                  // row 9
+data/music/loop4.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+35  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+ffffffffFFF-*  // epidemic 62
+ooooooooooo*  // epidemic 49
+MMMMMMMMMMM*  // epidemic 23
+oOoOoOoOoOOO*  // epidemic 10
+BBMMMMMNNMMMNN*  // epidemic 27
+ffffffffFFF*  // epidemic 30
+BSSSSSSSSSSS*  // epidemic 24
+MMMMMNNMMMNN*  // epidemic 59
+BBMMMMMNNMMMNN*  // epidemic 51
+UUUUUUUUUUU*  // epidemic 12
+MMMMMMMMMMM--*  // epidemic 63
+BBSSSSS*  // epidemic 53
+BSSSSSSSSS---*  // epidemic 69
+BSSSSSSSSSSS*  // epidemic 32
+MMMMMNNMMMNN*  // epidemic 19
+MMMMMNNMMMNN--*  // epidemic 67
+SSSSSSSSSSS*  // epidemic 16
+UUUUUUUUUUU*  // epidemic 44
+ooooooooooo*  // epidemic 33
+MMMMMNNMMMNN*  // epidemic 11
+MMMMMMMMMMM--*  // epidemic 71
+oOoOoOoOoOOO*  // epidemic 50
+BBSSSSS*  // epidemic 21
+ffffffffFFF*  // epidemic 54
+oOoOoOoOoOOO*  // epidemic 26
+BBSSSSS*  // epidemic 37
+BBBBBUUUUU-----*  // epidemic 73
+MMMMMMMMMMM*  // epidemic 39
+SSSSSSSSSSS--*  // epidemic 72

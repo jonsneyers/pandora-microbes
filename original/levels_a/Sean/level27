@@ -1,0 +1,42 @@
+Spread Out
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+W                 // row 1
+E            *    // row 2
+W                 // row 3
+E                 // row 4
+W                 // row 5
+E                 // row 6
+W                 // row 7
+E                 // row 8
+W                 // row 9
+data/music/loop11.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+20  // number of epidemics
+30  // max number of microbes per epidemic
+MMMM-MMMM*  // epidemic 1
+MM-MMM-SMN*  // epidemic 2
+SBMNSMNM*  // epidemic 6
+BMMMMNN--*  // epidemic 9
+ffffFFFFFFFUUUUUU*  // epidemic 55
+ooOOooOCooOOooOY*  // epidemic 27
+MMMMMMMMMXMMMXMMMM*  // epidemic 40
+BBBMMMMNN*  // epidemic 18
+ffffffUUUUUUUUUU*  // epidemic 53
+SSSSSSSSSSS*  // epidemic 17
+ooOOooOOooOOooOO*  // epidemic 31
+BBBMMMMNN--*  // epidemic 15
+SSSSSMMMN*  // epidemic 5
+ffffFFFFFFFUUUUUU*  // epidemic 59
+MMffMMffMMMfffMMfF*  // epidemic 35
+ooOOooOOooOOooOO*  // epidemic 72
+BBBFFFUUUBBBFFFUFB*  // epidemic 66
+BBBBBooooooOOOOO*  // epidemic 54
+MNfMNfMNfMNfSSSSffF*  // epidemic 67
+CSSSSSSSCSSSSSSSSS*  // epidemic 78

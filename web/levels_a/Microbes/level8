@@ -1,0 +1,71 @@
+Mini
+200 // initial gold
+5   // nb lives
+7  // rows
+8  // columns
+        
+  !!.!  
+ !    ! 
+ !    ! 
+ !   *! 
+ !   !  
+E!      
+data/music/loop4.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-21.dat
+50 // number of waves
+20  // max number of enemies per wave
+MMM-MMM*
+MM-MMM-SMM*
+SMMMMMMM*
+SSSM-SSSM*
+SSSSSMMMN*
+SBMNSMNM*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+BoOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+BSSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+BBMMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS*
+ffffffffFFF*
+MMMMMMMMMMM*
+SSSSSSSSSSS*
+ooooooooooo*
+oOoOoOoOoOOO*
+MMMMMNNMMMNN*
+UUUUUUUUUUU*
+BBSSSSS-----*
+ffffffffFFF-*
+MMMMMMMMMMM--*
+SSSSSSSSSSS--*
+ooooooooooo---*
+oOoOoOoOoOOO----*
+MMMMMNNMMMNN--*
+UUUUUUUUUUU--*
+BSSSSSSSSS---*
+ffffffffFFF--*
+MMMMMMMMMMM--*
+SSSSSSSSSSS--*
+BBBBBUUUUU-----*
+SSSSSSSSSSfffFFNNN*
+

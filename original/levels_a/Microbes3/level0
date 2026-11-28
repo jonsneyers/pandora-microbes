@@ -1,0 +1,33 @@
+MAIN MENU
+200  // initial energy
+10  // number of lives
+15  // number of rows
+25  // number of columns
+                            // row 1
+ %   %H       $             // row 2
+ %% %% %%$$%%%$  %%%$$$     // row 3
+ %%%%%$% $ % %$$$% %$       // row 4
+ % % %$% $ % %$ $%%%$$$$    // row 5
+ % % %$% $ % %$ $%     $    // row 6
+ %   %$%%$ %%%$$$%%%$$$$    // row 7
+                            // row 8
+E                    A      // row 9
+   c .......     T      *   // row 10
+E    m.m.m.m    yUC     m   // row 11
+   T m.m.m.m    YaC  c  *   // row 12
+E    m.m.m.m    ZAC     m   // row 13
+   c .......   S   S    *   // row 14
+E            S   S   S      // row 15
+data/music/menu.ogg
+data/sounds/
+data/tiles.png
+data/menubg.png
+data/enemies.dat
+data/techtree.dat
+5  // number of epidemics
+20  // max number of microbes per epidemic
+M*  // epidemic 1
+M*  // epidemic 2
+M*  // epidemic 3
+M*  // epidemic 4
+SSZCMXNBBUUUooOYffF*  // epidemic 5

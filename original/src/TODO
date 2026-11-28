@@ -1,0 +1,18 @@
+TODO list:
+
+- hp bars on enemies (sprited ones only)
+- toggle hp bars (is this needed?)
+- animated sprites
+- button remapping
+- replace menu/selection cursor with png
+- check forum suggestions
+- mobile units (immobile base with multiple mobile units?)
+- cursor hero, does some dmg, can level up
+- better level(pack) selection (matrix of previews)
+- maybe an upgrade shop?
+- design a multi-level campaign with some plot
+- press shoulder button in main menu to temporarily see highscores
+- bonus items? e.g. ATP gives energy, adrenaline gives speed etc.
+    spawn randomly and you have to pick it up, if microbes gets it
+    first it gets the bonus in hp or speed
+- build queue

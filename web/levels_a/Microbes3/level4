@@ -1,0 +1,66 @@
+Cancer
+200  // initial energy
+10  // number of lives
+13  // number of rows
+19  // number of columns
+                      // row 1
+                      // row 2
+                      // row 3
+#      . .     $$$    // row 4
+###    ..#.   $$$     // row 5
+##    .###..  $$      // row 6
+#### .#  #.  $$       // row 7
+#####.# #..  && !!!   // row 8
+## ##..#..  &&        // row 9
+# # ##....# %&&!!!    // row 10
+## # ##.####%&        // row 11
+#E# #######%&& !!!!   // row 12
+##########%%&     *   // row 13
+data/music/loop10.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+40  // number of epidemics
+20  // max number of microbes per epidemic
+MMMMMMMMMM* 0  // epidemic 1
+SSSSMMMMM* 0  // epidemic 2
+BBUUMMMX-B* 0  // epidemic 3
+ooooOOOOOOO* 0  // epidemic 4
+ffffFFF---C---* 0  // epidemic 5
+MSNBUoOfFXYZ* 0  // epidemic 6
+MSNBUoOfFXYZ* 0  // epidemic 7
+ZZBUFXMOS--C----* 0  // epidemic 8
+ZZBUFXMOSNBUoOfFXYZ* 0  // epidemic 9
+ZZBUFXMOSNBUoOfFXYZ* 0  // epidemic 10
+CC----* 0  // epidemic 11
+NNNC* 0  // epidemic 12
+NCNCNCN* 0  // epidemic 13
+NNNNNCC* 0  // epidemic 14
+NNNNNNCCC* 0  // epidemic 15
+CB* 0  // epidemic 16
+CBBB* 0  // epidemic 17
+CBBBBB* 0  // epidemic 18
+CBBBBBBB* 0  // epidemic 19
+CBBBBCBBBBB* 0  // epidemic 20
+CBBBBBBBBBBB* 0  // epidemic 21
+CBBBBBBCBBBBBB* 0  // epidemic 22
+CBBBCBBBBBBBBBBBB* 0  // epidemic 23
+CBBBBBBBCBBBBBBBBB* 0  // epidemic 24
+CBBBCBBBBBBBCBBBBB* 0  // epidemic 25
+CBBBBBBBBBBBBCBBBB* 0  // epidemic 26
+CBBBBBCBBCBBBBBBBB* 0  // epidemic 27
+OBBBBBBBBBBBCBBBBB* 0  // epidemic 28
+OOBBBBBBBBBBBBCBBB* 0  // epidemic 29
+OOOBBBBCBBBBBBBBBB* 0  // epidemic 30
+CCOOBBBBBBBBBCBBBB* 0  // epidemic 31
+OOOOOBBBCBBBCBBBBB* 0  // epidemic 32
+CCOOYOBBBBBCBBBBBB* 0  // epidemic 33
+OOOOOOOBBBBCBBBBCB* 0  // epidemic 34
+OOOYOYOOBBBBBBCBBB* 0  // epidemic 35
+OOOOOOOOOBBBBBBBCB* 0  // epidemic 36
+OOOCOCCCOOBBBBCBBB* 0  // epidemic 37
+COOOOOYOOOOBBBBCBB* 0  // epidemic 38
+OOOOCOOOYOOOBBCBBC* 0  // epidemic 39
+COOOOOOOYOOOOBBCBB* 0  // epidemic 40

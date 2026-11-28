@@ -1,0 +1,33 @@
+MAIN MENU
+200 // initial gold
+10   // nb lives
+15  // rows
+25  // columns
+                         
+ wwwwwwwwwwwwwwwwwwwwwwwE
+ w  A               B  w 
+ w D   ...........   C w 
+ wB   .............   Aw 
+ w    .............    w 
+ w A  .............  B w 
+ *    .............     E
+ w B  .............  A w 
+ w    .............    w 
+ wA   .............   Bw 
+ w C   ...........   D w 
+ w  B               A  w 
+ wwwwwwwwwwwwwwwwwwwwwwwE
+                         
+data/music/menu.mp3
+data/sounds
+data/pandora-tiles.png
+data/menubg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+5
+20
+F*
+F*
+F*
+F*
+FFFGGGHHH*

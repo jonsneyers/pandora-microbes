@@ -1,0 +1,222 @@
+13  // number of enemies defined here
+M  // representation of enemy
+E. Coli Pacmanus
+Not very dangerous
+100 // hp
+150 // maxhp (not really used)
+1.5 // speed
+15 // bonus when killed
+0 // damage
+0 // square of range
+0 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+N  // representation of enemy
+Big Bacterium
+Strong and does damage
+600 // hp
+500 // maxhp (not really used)
+1.0 // speed
+60 // bonus when killed
+4 // damage
+7.0 // square of range
+0 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+B  // representation of enemy
+Berserker Bacterium
+Multi-attacks; slow but goes straight to target
+700 // hp
+600 // maxhp (not really used)
+0.7 // speed
+80 // bonus when killed
+2 // damage
+6 // square of range
+0 // chance in % of random move
+0 // can swim
+0 // can fly
+1 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+f  // representation of enemy
+HIV
+This virus can even go through cells
+100 // hp
+120 // maxhp (not really used)
+2 // speed
+20 // bonus when killed
+2 // damage
+3 // square of range
+0 // chance in % of random move
+1 // can swim
+1 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+F  // representation of enemy
+Ebola
+Very dangerous virus
+200 // hp
+180 // maxhp (not really used)
+1.6 // speed
+40 // bonus when killed
+5 // damage
+4 // square of range
+0 // chance in % of random move
+1 // can swim
+1 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+S  // representation of enemy
+Pacmanus Rapidus
+Weak but very fast
+50 // hp
+100 // maxhp (not really used)
+3.5 // speed
+10 // bonus when killed
+0 // damage
+0 // square of range
+0 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+U  // representation of enemy
+Mad cow disease
+It's crazy!
+200 // hp
+200 // maxhp (not really used)
+2.5 // speed
+25 // bonus when killed
+1 // damage
+2 // square of range
+30 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+o  // representation of enemy
+Common flu
+Virus, not very dangerous
+80 // hp
+120 // maxhp (not really used)
+1.3 // speed
+20 // bonus when killed
+0 // damage
+0 // square of range
+0 // chance in % of random move
+1 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+O  // representation of enemy
+Chicken pox
+Big, annoying virus
+400 // hp
+300 // maxhp (not really used)
+0.9 // speed
+30 // bonus when killed
+2 // damage
+5 // square of range
+0 // chance in % of random move
+1 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+X  // representation of enemy
+Mutated Pacmanus
+Avoids getting hurt
+130 // hp
+150 // maxhp (not really used)
+1.7 // speed
+25 // bonus when killed
+0 // damage
+0 // square of range
+-1 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+Y  // representation of enemy
+Mutated SuperFlu
+Smart virus
+200 // hp
+200 // maxhp (not really used)
+1.4 // speed
+50 // bonus when killed
+1 // damage
+6 // square of range
+-5 // chance in % of random move
+1 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+Z  // representation of enemy
+Mutated Rapidus
+Fast and furious
+70 // hp
+100 // maxhp (not really used)
+4 // speed
+25 // bonus when killed
+8 // damage
+3 // square of range
+-1 // chance in % of random move
+0 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+C  // representation of enemy
+Cancer cell
+Regenerates and multiplies
+300 // hp
+500 // maxhp (will split in two)
+0.7 // speed
+80 // bonus when killed
+3 // damage
+7 // square of range
+15 // chance in % of random move
+1 // can swim
+0 // can fly
+0 // berserker
+1 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)

@@ -1,0 +1,34 @@
+Nubs, nubs, nubs
+200 // initial gold
+10  // nb lives
+10  // rows
+10  // columns
+          
+        * 
+          
+          
+          
+  wwwwww  
+          
+          
+ E        
+          
+data/music/nubs_song.ogg
+data/sounds/
+data/pandora-tiles.png
+data/pandora-bg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+10  // number of waves
+10  // max number of enemies per wave
+H-HH-HHHH*
+HHHH-HHHH*
+HHHHHHHHH*
+HHG-HHG-*
+HHGHHGHHG*
+HGHG-HGHG*
+HHGHHGHHG*
+HGHGHGHG*
+HGF-HGFF*
+HHFFHHFFH*
+

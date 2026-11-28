@@ -1,0 +1,76 @@
+Mutagenesis
+150  // initial energy
+5  // number of lives
+13  // number of rows
+13  // number of columns
+*           *   // row 1
+    $   %       // row 2
+$$$$$   %%%%%   // row 3
+E           E   // row 4
+    .......     // row 5
+  PP W W P.     // row 6
+E.PP  *  PP.E   // row 7
+  .P W W PP     // row 8
+  .......       // row 9
+E           E   // row 10
+%%%%%   $$$$$   // row 11
+    %   $       // row 12
+*           *   // row 13
+data/music/loop14.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+50  // number of epidemics
+18  // max number of microbes per epidemic
+M-M-MM-MM-MMM-MMM* 0  // epidemic 1
+MMMN-MMMN-MMMMMNN* 0  // epidemic 2
+MMNMMNMMNMMXMMNNN* 0  // epidemic 3
+XXXX-XXXX-XXX-XXX* 0  // epidemic 4
+XMXMXMXMXMXMXMXMX* 0  // epidemic 5
+XMXMXMXMXMXMXMXMX* 0  // epidemic 6
+SSSSSSSSSSSSSSSSZ* 0  // epidemic 7
+SZSZSZSZSZSZSZSZZ* -1  // epidemic 8
+ZZZZZZZZZZZZZZZZZ* -2  // epidemic 9
+XXXZZZXXXZZZXXXZZ* -1  // epidemic 10
+XXXXXXXXXXXXXXXXX* -2  // epidemic 11
+ZZZZZZZZZZZZZZZZZ* -2  // epidemic 12
+MMMMMMMMMMMMMMMMN* 0  // epidemic 13
+ooooooooooooooooO* 0  // epidemic 14
+ooooooooooooOoOoO* 0  // epidemic 15
+ooOOooOOooOOooOOY* 0  // epidemic 16
+oYoYoYoYoYoYoYoYY* 0  // epidemic 17
+XYXYXYXYXYXYXYXYX* 1  // epidemic 18
+YYYYYYYYYYYYYYYYY* 2  // epidemic 19
+XXXXXXXXXXXXXXXXX* 3  // epidemic 20
+ZZZZZZZZZZZZZZZZZ* 4  // epidemic 21
+BBXXBBXXBBXXBBXXB* -2  // epidemic 22
+UUUUUUUUUUUUUUUUU* -1  // epidemic 23
+OYOYOYOYOYOYOYOYY* 0  // epidemic 24
+ZZZZZZZZZZZZZZZZZ* 0  // epidemic 25
+BZBZBZBZBZBZBZBZB* 0  // epidemic 26
+XYZYXYZYXYZYXYZYX* 0  // epidemic 27
+YZXZYZXZYZXZYZXZY* 0  // epidemic 28
+ZXYXZXYXZXYXZXYXf* 0  // epidemic 29
+BYBYBYBYBYBYBYBYB* 0  // epidemic 30
+fffffffffffffffff* 1  // epidemic 31
+fffFfffffFffffffF* 2  // epidemic 32
+ffFffFffFffFffFZF* 3  // epidemic 33
+ZZFZZFZZFZZFZZFZF* 4  // epidemic 34
+UUUUUUUUUUUUUUUUU* -1  // epidemic 35
+UUUUUUUUUUUUUUUUU* -2  // epidemic 36
+ZZZZZZZZZZZZZZZZZ* -2  // epidemic 37
+YYYYYYYYYYYYYYYYY* -2  // epidemic 38
+OBOY-OBOY-OBOY* 0  // epidemic 39
+ZooM-ZooM-ZooM* 0  // epidemic 40
+BOOM-BooM-BOOM* 0  // epidemic 41
+FFFFFFFFFFFFFFFFF* -1  // epidemic 42
+ZZZZZZZZZZZZZZZZZ* -1  // epidemic 43
+YYYYYYYYYYYYYYYYY* 0  // epidemic 44
+XXXXXXXXXXXXXXXXX* 0  // epidemic 45
+BZZZBZZZBZZZBZZZZ* 0  // epidemic 46
+BUBUBUZZBUBUBUZZZ* 0  // epidemic 47
+OYOYOYYYYYFYZYFZZ* 0  // epidemic 48
+BBXYZBBXYZBBXYZFF* -1  // epidemic 49
+BBXYZBBXYZBBXYZFF* -2  // epidemic 50

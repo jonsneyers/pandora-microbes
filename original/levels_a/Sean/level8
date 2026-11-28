@@ -1,0 +1,72 @@
+Camel
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+           WWWW   // row 1
+WWWWWWWWWWWW *W   // row 2
+WW   W  W    WW   // row 3
+W          WWW    // row 4
+WE  W  W WWW      // row 5
+W   W  W W        // row 6
+W   W  W W        // row 7
+WE  WE W W        // row 8
+W W W WWEWWW      // row 9
+data/music/loop10.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+50  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SNFBfUfBBBBBBBBMBMMMMMM  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+ooooooooooo*  // epidemic 9
+oOoOoOoOoOOO*  // epidemic 10
+MMMMMNNMMMNN*  // epidemic 11
+UUUUUUUUUUU*  // epidemic 12
+BBSSSSS*  // epidemic 13
+ffffffffFFF*  // epidemic 14
+MMMMMMMMMMM*  // epidemic 15
+SSSSSSSSSSS*  // epidemic 16
+ooooooooooo*  // epidemic 17
+BoOoOoOoOoOOO*  // epidemic 18
+MMMMMNNMMMNN*  // epidemic 19
+UUUUUUUUUUU*  // epidemic 20
+BBSSSSS*  // epidemic 21
+ffffffffFFF*  // epidemic 22
+MMMMMMMMMMM*  // epidemic 23
+BSSSSSSSSSSS*  // epidemic 24
+ooooooooooo*  // epidemic 25
+oOoOoOoOoOOO*  // epidemic 26
+BBMMMMMNNMMMNN*  // epidemic 27
+UUUUUUUUUUU*  // epidemic 28
+BBSSSSS*  // epidemic 29
+ffffffffFFF*  // epidemic 30
+MMMMMMMMMMM*  // epidemic 31
+BSSSSSSSSSSS*  // epidemic 32
+ooooooooooo*  // epidemic 33
+oOoOoOoOoOOO*  // epidemic 34
+BBMMMMMNNMMMNN*  // epidemic 35
+UUUUUUUUUUU*  // epidemic 36
+BBSSSSS*  // epidemic 37
+ffffffffFFF*  // epidemic 38
+MMMMMMMMMMM*  // epidemic 39
+BSSSSSSSSSSS*  // epidemic 40
+ooooooooooo*  // epidemic 41
+oOoOoOoOoOOO*  // epidemic 42
+BBMMMMMNNMMMNN*  // epidemic 43
+UUUUUUUUUUU*  // epidemic 44
+BBSSSSS*  // epidemic 45
+ffffffffFFF*  // epidemic 46
+MMMMMMMMMMM*  // epidemic 47
+BSSSSSSSSSSS*  // epidemic 48
+ooooooooooo*  // epidemic 49
+oOoOoOoOoOOO*  // epidemic 50

@@ -1,0 +1,66 @@
+Path 2
+450  // initial energy
+10  // number of lives
+13  // number of rows
+19  // number of columns
+###!!!!!!!!!!!!!###   // row 1
+#!###############!#   // row 2
+#!#!!!!!! !!!!!!#!#   // row 3
+E!#!!#########!!#!E   // row 4
+#!#!!#!!! !!!#!!#!#   // row 5
+#!#!!#!!###!!#!!#!#   // row 6
+# #  #  #*#  #  # #   // row 7
+#!#!!#!!###!!#!!#!#   // row 8
+#!#!!#!!! !!!#!!#!#   // row 9
+E!#!!#########!!#!E   // row 10
+#!#!!!!!! !!!!!!#!#   // row 11
+#!###############!#   // row 12
+###!!!!!!!!!!!!!###   // row 13
+data/music/loop6.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+40  // number of epidemics
+20  // max number of microbes per epidemic
+M-MM-MMM*  // epidemic 1
+M-MM-MMMN*  // epidemic 2
+SMM-SMMM-SMMN*  // epidemic 3
+SMMSMMMSMMN*  // epidemic 4
+SMMSMMMSMMN*  // epidemic 5
+SSMMSSMMSSNN*  // epidemic 6
+SSMMSSMMSSNN*  // epidemic 7
+oooooooooooo*  // epidemic 8
+OOOOOOOOOOOO*  // epidemic 9
+MMMMMMMMMMMM*  // epidemic 10
+SSSSSSSSSSSS*  // epidemic 11
+BMMMMBMMMMB*  // epidemic 12
+oooooooooooo*  // epidemic 13
+OOOOOOOOOOOO*  // epidemic 14
+MMMMMMMMMMMM*  // epidemic 15
+SSSSSSSSSSSS*  // epidemic 16
+BMMMMBMMMMB*  // epidemic 17
+oooooooooooo*  // epidemic 18
+OOOOOOOOOOOO*  // epidemic 19
+MMMMMMMMMMMM*  // epidemic 20
+SSSSSSSSSSSS*  // epidemic 21
+BMMMMBMMMMB*  // epidemic 22
+oooooooooooo*  // epidemic 23
+OOOOOOOOOOOO*  // epidemic 24
+MMMMMMMMMMMM*  // epidemic 25
+SSSSSSSSSSSS*  // epidemic 26
+BMMMMBMMMMB*  // epidemic 27
+oooooooooooo*  // epidemic 28
+OOOOOOOOOOOO*  // epidemic 29
+MMMMMMMMMMMM*  // epidemic 30
+SSSSSSSSSSSS*  // epidemic 31
+BMMMMBMMMMB*  // epidemic 32
+oooooooooooo*  // epidemic 33
+OOOOOOOOOOOO*  // epidemic 34
+MMMMMMMMMMMM*  // epidemic 35
+SSSSSSSSSSSS*  // epidemic 36
+BMMMMBMMMMB*  // epidemic 37
+oooooooooooo*  // epidemic 38
+OOOOOOOOOOOO*  // epidemic 39
+BBBBNNNNSSSSSSSS*  // epidemic 40

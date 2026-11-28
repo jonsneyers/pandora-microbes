@@ -1,0 +1,66 @@
+Rations
+450 //Initial Gold
+10   // nb lifes
+13  // rows
+21  // columns
+E###################E
+##WWWWWWWW#WWWWWWWW##
+#W!!#### W#W ####!!W#
+#W!#####     #####!W#
+#W##WWWWWWW.WWWWW##W#
+#W##W!!###W   !!W##W#
+#.###### *W* ######.#
+#W##W!!   W###!!W##W#
+#W##WWWWW.WWWWWWW##W#
+#W!#####     #####!W#
+#W!!#### W#W ####!!W#
+##WWWWWWWW#WWWWWWWW##
+E###################E
+data/music/loop6.mp3
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+40 //number of waves
+20  //max number of enemies per wave
+M-MM-MMM*
+M-MM-MMMN*
+SMM-SMMM-SMMN*
+SMMSMMMSMMN*
+SMMSMMMSMMN*
+SSMMSSMMSSNN*
+SSMMSSMMSSNN*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+MMMMMMMMMMMM*
+SSSSSSSSSSSS*
+BMMMMBMMMMB*
+oooooooooooo*
+OOOOOOOOOOOO*
+BBBBNNNNSSSSSSSS*

@@ -1,0 +1,117 @@
+Pandora Microbes 1.0
+
+
+Coding: _wb_
+
+Graphics: _wb_
+(and the Wikipedia diagram by A. Rad)
+
+
+Music: _wb_
+
+Sound fx: Askarus
+
+Speech: eSpeak by Jonathan Duddington
+
+
+Level design:
+_wb_
+Askarus
+Gadgetoid
+Sean
+
+
+
+Thanks...
+
+...to the OpenPandora Team
+for making the Pandora
+
+
+...to notaz for his tweaked SDL
+and for his NEON tweaks to SDL_gfx
+
+
+...to Sam Lantinga for SDL
+
+
+...to Andreas Schiffler for SDL_gfx
+
+
+...to Askarus for sound effects
+and the unit mode icons
+
+
+...to Christoph.Krn for guihints
+and the help screen background
+
+
+...to Mardt Stereo for The Nubs Song
+
+
+
+Thanks to the Pandora forum members
+for their bug reports
+and many useful suggestions!
+
+In particular:
+Askarus,
+b_o_b,
+buechse,
+B-ZaR,
+Christoph.Krn,
+DREDD,
+dummi,
+foxblock,
+frefol,
+Gadgetoid,
+Linux-SWAT,
+PowerGod,
+and thatgui.
+
+
+All coding was done on the Pandora itself,
+using the Pandora keyboard.
+
+
+The following libraries were used:
+
+SDL
+SDL_mixer
+SDL_image
+SDL_ttf
+SDL_gfx
+eSpeak
+GNU C library
+
+
+
+The following tools were used:
+
+The GIMP
+
+Roland FP-7F digital piano
+
+Audacity
+
+SunVox
+
+Midnight Commander
+(Cooledit for all coding)
+
+gcc
+
+Several other GNU programs
+
+
+
+
+Copyright: Jon '_wb_' Sneyers, 2012-2013.
+
+
+License: GNU General Public License version 3
+
+
+
+
+

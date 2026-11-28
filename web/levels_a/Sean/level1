@@ -1,0 +1,31 @@
+Hon Kon
+200  // initial energy
+10  // number of lives
+13  // number of rows
+13  // number of columns
+                // row 1
+ EEEEEEEE       // row 2
+                // row 3
+                // row 4
+    .           // row 5
+     ...P       // row 6
+     .   PW     // row 7
+       PP W     // row 8
+                // row 9
+                // row 10
+                // row 11
+           *    // row 12
+                // row 13
+data/music/happy.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-tutorial.dat
+5  // number of epidemics
+20  // max number of microbes per epidemic
+M-MM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5

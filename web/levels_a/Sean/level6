@@ -1,0 +1,42 @@
+Safe to Form Your Life
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+                  // row 1
+    W W.     *    // row 2
+ WWWW W .         // row 3
+    W  W .        // row 4
+    W   W .       // row 5
+    WWW  WW.W     // row 6
+    W   E W .W    // row 7
+ E  W     W  .W   // row 8
+    W     W       // row 9
+data/music/loop14.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+20  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+ooooooooooo*  // epidemic 9
+oOoOoOoOoOOO*  // epidemic 10
+MMMMMNNMMMNN*  // epidemic 11
+UUUUUUUUUUU*  // epidemic 12
+BBSSSSS*  // epidemic 13
+MMMMMMMMMMM*  // epidemic 14
+SSSSSSSSSSS*  // epidemic 15
+ooooooooooo*  // epidemic 16
+oOoOoOoOoOOO*  // epidemic 17
+MMMMMNNMMMNN*  // epidemic 18
+BBBBBUUUUU-----*  // epidemic 19
+SSSSSSSSSSfffNNN--*  // epidemic 20

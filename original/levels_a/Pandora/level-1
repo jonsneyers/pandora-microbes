@@ -1,0 +1,29 @@
+HELP
+200 // initial gold
+10   // nb lives
+15  // rows
+25  // columns
+  ..                      
+                          
+  ..B                     
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+data/music/menu.mp3
+
+data/pandora-tiles.png
+data/pandora-bg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+1
+15
+FGH*

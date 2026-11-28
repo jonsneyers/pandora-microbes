@@ -1,0 +1,42 @@
+Safe Zone
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+EEEEEEEWWWW       // row 1
+       W  W W W   // row 2
+     W W  W .     // row 3
+     W W  W W     // row 4
+     W W  W W     // row 5
+     W W  W W     // row 6
+     W W  W W     // row 7
+     W W  W W W   // row 8
+     W      W *   // row 9
+data/music/loop4b.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+20  // number of epidemics
+30  // max number of microbes per epidemic
+MMMMMNNMMMNN*  // epidemic 19
+ffffffffFFF*  // epidemic 46
+ooooooooooo*  // epidemic 9
+ffffffffFFF--*  // epidemic 70
+SSSSSSSSSSS*  // epidemic 8
+MMMMMMMMMMM*  // epidemic 47
+oOoOoOoOoOOO*  // epidemic 10
+BSSSSSSSSS---*  // epidemic 69
+ooooooooooo---*  // epidemic 65
+ooooooooooo*  // epidemic 49
+ffffffffFFF*  // epidemic 30
+UUUUUUUUUUU*  // epidemic 52
+oOoOoOoOoOOO----*  // epidemic 66
+BoOoOoOoOoOOO*  // epidemic 18
+ffffffffFFF*  // epidemic 54
+oOoOoOoOoOOO*  // epidemic 58
+ooooooooooo*  // epidemic 25
+MM-MMM-SMM*  // epidemic 2
+SSSM-SSSM*  // epidemic 4
+BBMMMMMNNMMMNN*  // epidemic 51

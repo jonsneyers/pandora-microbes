@@ -1,0 +1,27 @@
+HELP
+200 // initial gold
+10   // nb lives
+13  // rows
+25  // columns
+                          
+                          
+                          
+                          
+                          
+  ...                     
+  ..                      
+  . T                     
+  . T                     
+                          
+                          
+  ...                     
+  ...                     
+data/music/menu.ogg
+
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+1
+15
+MSNBUoOfFXZYC*

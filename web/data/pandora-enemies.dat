@@ -1,0 +1,52 @@
+3  // number of enemies defined here
+F  // representation of enemy
+CircuitCo
+Broken boards
+600 // hp
+500 // maxhp (not really used)
+1.5 // speed
+50 // bonus when killed
+8 // damage
+8.0 // square of range
+0 // chance in % of random move
+1 // can swim
+0 // can fly
+0 // berserker
+0 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+G  // representation of enemy
+PTOD
+Purple Tint Of Death
+800 // hp
+600 // maxhp (not really used)
+0.8 // speed
+50 // bonus when killed
+3 // damage
+6.0 // square of range
+0 // chance in % of random move
+0 // can swim
+0 // can fly
+1 // berserker
+0 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)
+H  // representation of enemy
+Broken nub
+Goes wildly in all directions
+300 // hp
+800 // maxhp (not really used)
+3.0 // speed
+30 // bonus when killed
+2 // damage
+6 // square of range
+50 // chance in % of random move
+1 // can swim
+1 // can fly
+0 // berserker
+0 // built-in drawing (no tile)
+1 // built-in bullet
+bullet not used
+---------------- (reserved field)

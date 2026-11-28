@@ -1,0 +1,223 @@
+10 // nb of things described here
+ABCD*  // initial buildables
+w.E*P  // level design buildables
+    // representation
+Empty spot
+Put OPT members here
+0 // hp (only for towers)
+1 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+w    // representation
+Wall
+Blocks the bad stuff
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+E    // representation
+Bad stuff source
+Delays start here
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+*    // representation
+Working Pandoras left
+You lose if this reaches 0
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+.    // representation
+Water
+Not everything can swim
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+P    // representation
+Poison
+Hurts anything it touches
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+1 // square of range
+5 // dmg
+0 // cost
+0 // sell value
+1 // shooting speed
+-1 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+A    // representation
+EvilDragon
+Protects other OPT members
+3000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+6 // square of range
+5 // dmg
+200 // cost
+100 // sell value
+50 // shooting speed
+4 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+1 0 -------------------- // blocks microbe attacks, blocks tower attacks
+B    // representation
+Craigix
+Love him or hate him
+1500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+* // upgrade to
+10 // square of range
+10 // dmg
+100 // cost
+50 // sell value
+10 // shooting speed
+-1 // healing
+3 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+C    // representation
+MWeston
+Superior design
+4000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+8 // square of range
+15 // dmg
+300 // cost
+150 // sell value
+1 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+6 // max mode
+1 // regenerate (at shooting speed)
+-------------------- // reserved line
+D    // representation
+mfk
+Finds all kinds of parts
+2500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+12 // square of range
+8 // dmg
+150 // cost
+150 // sell value
+20 // shooting speed
+0 // healing
+0 // slowing
+0.1 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line

@@ -1,0 +1,77 @@
+Winding path
+100  // initial energy
+10  // number of lives
+14  // number of rows
+19  // number of columns
+!!!!!!!!!!!!!!!!!!!   // row 1
+!E                !   // row 2
+!!!!!!!...!!!!!! !!   // row 3
+!              !  !   // row 4
+!  !!!!!!!!! ! ! !!   // row 5
+!! !       !!! ! !!   // row 6
+!  !  !  !     !  !   // row 7
+!! !! !!!!!!!! !  !   // row 8
+!   ! !        ! !!   // row 9
+!! !! ! !!!!!!   !!   // row 10
+!  !         ! !  !   // row 11
+!! !!!!!! !! !!!!!!   // row 12
+!         !      *    // row 13
+!!!!!!!!!!!!!!!!!!!   // row 14
+data/music/loop4.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-13.dat
+50  // number of epidemics
+20  // max number of microbes per epidemic
+M-MM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+BMMMMNN--*  // epidemic 9
+MMMMMMMMMMM*  // epidemic 10
+SSSSSSSSSSS*  // epidemic 11
+BBMMMMNN--*  // epidemic 12
+MMMMMMMMMMM*  // epidemic 13
+ooooooooooo*  // epidemic 14
+BBBOOOOMMMMNN--*  // epidemic 15
+MMMMMMMMMMM*  // epidemic 16
+SSSSSSSSSSS*  // epidemic 17
+BBBMMMMNN--*  // epidemic 18
+MMMMMMMMMMM*  // epidemic 19
+SSSSSSSSSSS*  // epidemic 20
+BBBMMMMNN--*  // epidemic 21
+MMMMMMMMMMM*  // epidemic 22
+SSSSSSSSSSS*  // epidemic 23
+BUBUBMMMMNN--*  // epidemic 24
+MMMMMMMMMMM*  // epidemic 25
+SSSSSSSSSSS*  // epidemic 26
+UUUUMMMMNN--*  // epidemic 27
+MMMMMMMMMMM*  // epidemic 28
+SSSSSSSSSSS*  // epidemic 29
+UUUUMMMMNN--*  // epidemic 30
+MMMMMMMMMMM*  // epidemic 31
+SSSSSSSSSSS*  // epidemic 32
+BBBMMMMNN--*  // epidemic 33
+MMMMMMMMMMM*  // epidemic 34
+SSSSSSSSSSS*  // epidemic 35
+BBBMMMMNN--*  // epidemic 36
+MMMMMMMMMMM*  // epidemic 37
+SSSSSSSSSSS*  // epidemic 38
+BBBffMMMMNN--*  // epidemic 39
+MMMMMMMMMMM*  // epidemic 40
+SSSSSSSSSSS*  // epidemic 41
+ffffFFffffFFFF*  // epidemic 42
+MMMMMMMMMMM*  // epidemic 43
+SSSSSSSSSSS*  // epidemic 44
+UUUUMMMMNN--*  // epidemic 45
+MMMMMMMMMMM*  // epidemic 46
+SSSSSSSSSSS*  // epidemic 47
+UUUUMMMNN--*  // epidemic 48
+MMMMMMMMMMM*  // epidemic 49
+SSSSSSSSSSS*  // epidemic 50

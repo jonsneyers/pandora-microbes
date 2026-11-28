@@ -1,0 +1,37 @@
+ESP B
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+...............   // row 1
+.....        *.   // row 2
+.....     '& ..   // row 3
+...E     ' ' ..   // row 4
+....E ''' ' ...   // row 5
+..  '''   '....   // row 6
+. ''...EE'.....   // row 7
+.E......E......   // row 8
+...............   // row 9
+data/music/loop13.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+15  // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+ooooooooooo*  // epidemic 9
+oOoOoOoOoOOO*  // epidemic 10
+MMMMMNNMMMNN*  // epidemic 11
+UUUUUUUUUUU*  // epidemic 12
+BBSSSSS*  // epidemic 13
+ffffffffFFF*  // epidemic 14
+MMMMMMMMMMM*  // epidemic 15

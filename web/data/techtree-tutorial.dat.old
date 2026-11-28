@@ -1,0 +1,377 @@
+17 // nb of things described here
+TF*  // initial buildables
+WE*.P  // level design buildables
+    // representation
+Bloodstream
+Put cells here
+0 // hp (only for towers)
+1 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+#    // representation
+Microbe path
+You cannot build here
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+!    // representation
+Microbe no-go
+You can build here
+0 // hp (only for towers)
+1 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+W    // representation
+Cell wall
+No microbe can pass
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+E    // representation
+Infected area
+Microbes grow here
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+*    // representation
+Living cells left
+You lose if this reaches 0
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+.    // representation
+Membrane
+Only viruses can pass
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+P    // representation
+Poison
+Hurts anything it touches
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+1 // square of range
+5 // dmg
+0 // cost
+0 // sell value
+1 // shooting speed
+-1 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+B    // representation
+Obstacle
+Blocks most microbes
+5000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+50 // cost
+30 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+F    // representation
+Small Obstacle
+Blocks most microbes
+2000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+B*  // upgrade to
+0 // square of range
+0 // dmg
+30 // cost
+10 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+T    // representation
+Myeloid Progenitor
+Does minor damage
+1000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+UC* // upgrade to
+5 // square of range
+2 // dmg
+50 // cost
+25 // sell value
+16 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+U    // representation
+Myeloblast
+Grown a bit
+2000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+AYV*  // upgrade to
+7 // square of range
+4 // dmg
+100 // cost
+75 // sell value
+13 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+V    // representation
+Monocyte
+Does medium damage
+3000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+X*  // upgrade to
+10 // square of range
+6 // dmg
+150 // cost
+150 // sell value
+11 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+X    // representation
+Macrophage
+Boosts surrounding cells
+5000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+5 // square of range
+12 // dmg
+200 // cost
+250 // sell value
+10 // shooting speed
+0 // healing
+0 // slowing
+0.5 // boosting
+0 // bonus
+6 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+Y    // representation
+Eosinophil
+Big range
+4000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+20 // square of range
+9 // dmg
+200 // cost
+175 // sell value
+30 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+C    // representation
+Mast cell
+Heals surrounding cells
+1500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+2 // square of range
+0 // dmg
+100 // cost
+50 // sell value
+25 // shooting speed
+2 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+A    // representation
+Neutrophil
+Does major damage
+4000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+8 // square of range
+13 // dmg
+150 // cost
+50 // sell value
+1 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line

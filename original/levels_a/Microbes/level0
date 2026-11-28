@@ -1,0 +1,33 @@
+MAIN MENU
+200 // initial gold
+10   // nb lives
+15  // rows
+25  // columns
+                         
+   WWWWWWWWWWWWWWWWWWW  E
+  VW              .  WT  
+ WWW  P           .  WWW 
+ W    .           .    W 
+ W    .           .    W 
+ WWa  .           .   WW 
+ *    .           . U   E
+ WWy  .           .G  WW 
+ W    .           .    W 
+ W    .           .    W 
+ WWW  .           P  WWW 
+  VW  .              WT  
+   WWWWWWWWWWWWWWWWWWW  E
+                         
+data/music/menu.ogg
+data/sounds/
+data/tiles.png
+data/menubg.png
+data/enemies.dat
+data/techtree-14.dat
+5
+20
+M*
+M*
+M*
+M*
+SSMMNBBUUUooOOfffF*

@@ -1,0 +1,46 @@
+Microbe attack!
+150 // initial gold
+10   // nb lives
+13  // rows
+18  // columns
+                  
+ E              E 
+                  
+                  
+                  
+          ..$$    
+          .  $    
+          W  .  . 
+          WW.. .. 
+           ..   . 
+    ..    ....    
+ E ....  ...... * 
+    ..            
+data/music/loop6.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-14.dat
+20  // number of waves
+20  // max number of enemies per wave
+MMMMMM*
+MMMMMMMMMM*
+MNMNMN*
+SSSSSS*
+oooooo*
+MMSSMMSS*
+oOoOoO*
+BMBMBB---*
+MMMMMM*
+SSSSSS*
+ffffff*
+fFfFfF*
+FFFFFF*
+UBUBUB*
+UFUFUF*
+BfBFBF*
+NNNUUNNN*
+fffFFFFFF*
+BBffffFFFF*
+NNNNSSSSS*

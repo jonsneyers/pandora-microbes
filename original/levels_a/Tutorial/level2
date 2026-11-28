@@ -1,0 +1,30 @@
+Some microbes hurt
+150 // initial gold
+10   // nb lives
+8  // rows
+13  // columns
+             
+ E       WW  
+WWWWWWWWWWW  
+             
+             
+  WWWWWWWWWWW
+  WW       * 
+             
+data/music/loop1.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-02.dat
+9  // number of waves
+20  // max number of enemies per wave
+M-M-MM-MMM*
+MM-MMM-MMMM*
+MMMMMMMMMMMMN-*
+MMMN-MMMN--*
+MNN-ooN-ooN-*
+oMoMoMoMoMoM*
+MoMOMoMOMoMON*
+oooNooooooooON--*
+ooO-ooO-OONNN*

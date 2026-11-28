@@ -1,0 +1,13 @@
+#!/bin/bash
+
+silver=0
+gold=0
+
+for i in levels/Microbes*/scores* levels/Tutorial/scores*
+do
+silver=$(($silver+`./hiscores-tool 0 $i`))
+gold=$(($gold+`./hiscores-tool 1 $i`))
+done
+echo $silver
+#echo $(($silver-$gold))
+echo $gold

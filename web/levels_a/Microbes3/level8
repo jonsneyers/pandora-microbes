@@ -1,0 +1,76 @@
+Tumor
+200  // initial energy
+5  // number of lives
+13  // number of rows
+19  // number of columns
+E'#'''##'''''#''''E   // row 1
+'#.#'#..###'#.#'#''   // row 2
+##..#.!.#..#. .#.#'   // row 3
+#.  ... ..!...!.!.#   // row 4
+ #..!. .!...  ...#    // row 5
+  # .   .  .. . #     // row 6
+                      // row 7
+$$$ $$ $$ $$ $$ $$$   // row 8
+                      // row 9
+.. ... ... ... ...    // row 10
+                      // row 11
+ ... ... ... ... ..   // row 12
+*         *       *   // row 13
+data/music/loop10.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+50  // number of epidemics
+20  // max number of microbes per epidemic
+N--C--N-C* 0  // epidemic 1
+C--B--C-B* 0  // epidemic 2
+O--C--O-C* 0  // epidemic 3
+C--C--C-C* 0  // epidemic 4
+MSNBUoOfFXYZ* 0  // epidemic 5
+MSNBUoOfFXYZ* 0  // epidemic 6
+ZZBUFXMOSNBUoOfFXYZ* 0  // epidemic 7
+ZZBUFXMOSNBUoOfFXYZ* 0  // epidemic 8
+ZZBUFXMOSNBUoOfFXYZ* 0  // epidemic 9
+NN* 0  // epidemic 10
+NNN* 0  // epidemic 11
+NNNN* 0  // epidemic 12
+NNNNN* 0  // epidemic 13
+NNNNNNCCC* 0  // epidemic 14
+CB* 0  // epidemic 15
+CBBB* 0  // epidemic 16
+CBBBBB* 0  // epidemic 17
+CBBBBBBB* 0  // epidemic 18
+CBBBBBBBBB* 0  // epidemic 19
+CBBBBBBBBBBB* 0  // epidemic 20
+CBBBBBBCBBBBBB* 0  // epidemic 21
+CBBBBBBBBBBBBBBB* 0  // epidemic 22
+CBBBBBBBCBBBBBBBBB* 0  // epidemic 23
+CBBBCBBBBBBBCBBBBB* 0  // epidemic 24
+CBBBBBBBBBBBBCBBBB* 0  // epidemic 25
+CBBBBBCBBCBBBBBBBB* 0  // epidemic 26
+OBBBBBBBBBBBCBBBBB* 0  // epidemic 27
+OOBBBBBBBBBBBBCBBB* 0  // epidemic 28
+OOOBBBBCBBBBBBBBBB* 0  // epidemic 29
+OOOOBBBBBBBBBCBBBB* 0  // epidemic 30
+OOOOOBBBCBBBCBBBBB* 0  // epidemic 31
+OOOOOOBBBBBCBBBBBB* 0  // epidemic 32
+OOOOOOOBBBBCBBBBCB* 0  // epidemic 33
+OOOOOOOOBBBBBBCBBB* 0  // epidemic 34
+OOOOOOOOOBBBBBBBCB* 0  // epidemic 35
+OOOOOCCCOOBBBBCBBB* 0  // epidemic 36
+OOOOOOOOOOOBBBBCBB* 0  // epidemic 37
+OOOOOOOOOOOOBBCBBC* 0  // epidemic 38
+OOOOOOOOOOOOOBBCBB* 0  // epidemic 39
+OOOOOOOOOOOOOOBBCB* 0  // epidemic 40
+CCCOOOOOOOOOOOOBBB* 0  // epidemic 41
+OOOOOOOOOOOOOOOOBC* 0  // epidemic 42
+OOOOOOOOOOOOOOOOOB* 0  // epidemic 43
+OCOCOCOCOCOCOCOCOC* 0  // epidemic 44
+OOOOOOOOOOOOOOOOOO* 0  // epidemic 45
+OYOCOOCOOCOOOCOOCO* 0  // epidemic 46
+OOOOOOOYOOOOOOOOOO* 0  // epidemic 47
+OOOOYOOOOOOOOYOOOO* 0  // epidemic 48
+OOOOYOOOOOYOOOOOOO* 0  // epidemic 49
+CYOOCOOYCOOCOYOCCC* 0  // epidemic 50

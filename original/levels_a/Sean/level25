@@ -1,0 +1,42 @@
+Grassland
+600  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+EEEE.....WWW      // row 1
+EEEE.!!!#WWW *    // row 2
+EEEE......$W      // row 3
+ WW $W#..%..      // row 4
+ WWWWWW...$W      // row 5
+ WWW WW% WWW      // row 6
+ W WWWWWWW W      // row 7
+ WWWWWWWWWWW      // row 8
+                  // row 9
+data/music/loop13.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+20  // number of epidemics
+30  // max number of microbes per epidemic
+MMMM-MMMM*  // epidemic 1
+MM-MMM-SMN*  // epidemic 2
+CSMMMMMN*  // epidemic 3
+ffffffUUUUUUUUUU*  // epidemic 57
+ffffFFFFFFFUUUUUU*  // epidemic 59
+UUUUBUUUBBUUUUUBBB*  // epidemic 61
+BBBBBooooooOOOOO*  // epidemic 58
+MNfMNfMNfMNfSSSSffF*  // epidemic 67
+ffffffUUUUUUUUUU*  // epidemic 57
+ffffFFFFFFFUUUUUU*  // epidemic 59
+ffffFFFFFFFUUUUUU*  // epidemic 55
+UUUfffFFFUUUUfffFF*  // epidemic 65
+UUUUBUUUBBUUUUUBBB*  // epidemic 63
+MMNMMNMMCCMNMMNMMN*  // epidemic 48
+MMMMMMMMMMMMMMMMMM*  // epidemic 47
+ooOOooOOooOOooOY*  // epidemic 76
+MNfMNfMNfMNfSSSSffF*  // epidemic 77
+CSSSSSSSCSSSSSSSSS*  // epidemic 78
+fffffffffffCffffff*  // epidemic 79
+FFFCCFFFFYZYZCCFFF*  // epidemic 80

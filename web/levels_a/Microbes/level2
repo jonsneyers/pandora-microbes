@@ -1,0 +1,59 @@
+Protect the cell!
+150 // initial gold
+10   // nb lives
+13  // rows
+19  // columns
+E                 E
+     .... ....     
+   ....     ....   
+  ...         ...  
+ ...           ... 
+ ..  !!         .. 
+ ..   *!        .. 
+ ..  !!         .. 
+ ...           ... 
+  ...         ...  
+   ....     ....   
+     .... ....     
+E                 E
+data/music/loop2.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-1.dat
+30 // number of waves
+20  // max number of enemies per wave
+MMM-MMMMN*
+MMNMMNMMN*
+MMNMMNMMN*
+UMUMUMUMUMN*
+UUUUUUUUUUU*
+SSSSSSSSSSS*
+UUBUUMNUUB*
+MMMMMMMMMMNN*
+SSSSMMMooo*
+MMooMMooMoMoMo*
+ooooooOoOoO*
+SSSSSSSSSSS*
+UUBUUMNUUB*
+MMMMMMMMMMNN*
+SSSSMMMooo*
+MMooMMooMoMoMo*
+ooooooOoOoO*
+MMooMMffMMfff*
+UUUUSSSSffff*
+UUUUBBBUUU*
+ooooooOoOoO*
+MMooMMffMMfff*
+UUUUSSSSffff*
+UUUUBBB--UUU*
+SSSSSSffffFF-*
+fffffFFFBB--*
+ooooooOoOoO*
+MMooMMffMMfff*
+UUUUSSSSffff*
+MMNNUUBBoOOfFF*
+
+
+

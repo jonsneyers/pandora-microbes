@@ -1,0 +1,43 @@
+Scrappy Damage
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+   WWWWW WWW W    // row 1
+   W         *    // row 2
+   W W W WWW W    // row 3
+   W W            // row 4
+   W W            // row 5
+   W W            // row 6
+WWWW W            // row 7
+WEW  W            // row 8
+W   W             // row 9
+data/music/loop6.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+21  // number of epidemics
+30  // max number of microbes per epidemic
+MMMM-MMMM*  // epidemic 1
+MM-MMM-SMN*  // epidemic 2
+CSMMMMMN*  // epidemic 3
+ffffffffFFF*  // epidemic 22
+UUUfffFFFUUUUfffFF*  // epidemic 68
+BSSSSSSSSS---*  // epidemic 69
+MM-MMM-SMM*  // epidemic 2
+ooOOooOOooOOooYY*  // epidemic 25
+CSSSSSSSCSSSSSSSSS*  // epidemic 78
+MMNMMNMMNMMNMMNXXX*  // epidemic 56
+ooOOooOOooOOooOY*  // epidemic 76
+ooooooooooo*  // epidemic 9
+UUUUBUUUBBUUUUUBBB*  // epidemic 63
+BBBBBooooooOOOOO*  // epidemic 54
+MNfMNfMNfMNfSSSSffF*  // epidemic 71
+oOoOoOoOoOOO*  // epidemic 58
+ffffFFFFFFFUUUUUU*  // epidemic 55
+ooOOooOOooOOooOO*  // epidemic 72
+BBSSSSS*  // epidemic 13
+oOoOoOoOoOOO*  // epidemic 50
+SMMMMMMM*  // epidemic 3

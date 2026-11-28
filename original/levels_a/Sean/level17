@@ -1,0 +1,36 @@
+They Are Coming
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+E W               // row 1
+E W  W       *    // row 2
+E WW W    W       // row 3
+  W  W     W      // row 4
+  W WW      W     // row 5
+  W  W            // row 6
+  WW W            // row 7
+  W  W            // row 8
+    WW            // row 9
+data/music/loop7.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+14  // number of epidemics
+30  // max number of microbes per epidemic
+MMMMMMMMMMM*  // epidemic 15
+oOoOoOoOoOOO*  // epidemic 26
+MMMMMMMMMMM--*  // epidemic 63
+SSSSSSSSSSS--*  // epidemic 64
+UUUUUUUUUUU--*  // epidemic 68
+BBMMMMMNNMMMNN*  // epidemic 43
+ooooooooooo*  // epidemic 41
+MMMMMMMMMMM*  // epidemic 47
+SSSSSSSSSSfffFFNNN*  // epidemic 75
+ooooooooooo---*  // epidemic 65
+oOoOoOoOoOOO*  // epidemic 42
+ffffffffFFF*  // epidemic 30
+BBSSSSS-----*  // epidemic 61
+MMMMMNNMMMNN*  // epidemic 19

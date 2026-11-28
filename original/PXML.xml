@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PXML xmlns="http://openpandora.org/namespaces/PXML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PXML_schema.xsd">
+<package id="microbes.wb">
+  <author name="Jon Sneyers" website="http://people.cs.kuleuven.be/~jon.sneyers"/>
+  <version major="1" minor="0" release="rel2" build="1" type="release"/>
+  <titles>
+    <title lang="en_US">Pandora Microbes</title>
+  </titles>
+  <descriptions>
+<description lang="en_US">
+Tower defense / survival RTS game.
+You control a reverse-engineered immune system and have to defend against invading microbes.
+More strategy/tactics involved than in a typical TD game: no fixed microbe paths,
+the microbes attack and destroy your units, your units have several modes of operation
+(focus on faster/stronger/weaker microbes, multi-target, etc)
+and you can aim them to adjust the covered area.
+Many different units (range, speed, healing, boost other units, slow down microbes, ...)
+and several different microbe types to be unlocked.
+Seven difficulty settings. Highscores. You can watch and save replays.
+Integrated level editor. Compo4All highscores.
+
+Your feedback is appreciated!
+Also, feel free to send me your self-made levels!
+(if I like them, I will include them in the next release)
+</description>
+  </descriptions>
+</package>
+<application id="microbes.wb.mainapp" appdata="microbes">
+  <exec command="run"/>
+  <title lang="en_US">Microbes</title>
+  <author name="Jon Sneyers" website="http://people.cs.kuleuven.be/~jon.sneyers"/>
+  <version major="1" minor="0" release="0" build="0" type="release"/>
+  <osversion major="1" minor="52" release="0" build="0"/>
+<description lang="en_US">
+Pandora Microbes!
+Tower defense / survival RTS game.
+</description>
+  <icon src="icon.png"/>
+  <previewpics>
+    <pic src="screenshot.jpg"/>
+    <pic src="screenshot2.jpg"/>
+    <pic src="screenshot3.jpg"/>
+    <pic src="screenshot4.jpg"/>
+    <pic src="screenshot5.jpg"/>
+    <pic src="screenshot6.png"/>
+    <pic src="screenshot7.jpg"/>
+    <pic src="screenshot8.jpg"/>
+    <pic src="screenshot9.jpg"/>
+  </previewpics>
+  <licenses>
+    <license name="GPLv3" url="http://www.gnu.org/copyleft/gpl.html" sourcecodeurl="./"/>
+  </licenses>
+  <info name="Microbes readme" type="text/plain" src="README"/>-->
+  <categories>
+    <category name="Game">
+	<subcategory name="StrategyGame"/>
+    </category>
+  </categories>
+</application>
+</PXML>

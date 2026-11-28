@@ -1,0 +1,45 @@
+Poison Eject
+400  // initial energy
+10  // number of lives
+14  // number of rows
+19  // number of columns
+        WWWWW         // row 1
+EEE&    WPPPW         // row 2
+EEE     WPPPW         // row 3
+EEE     WPPPW         // row 4
+EEE     WPPPW         // row 5
+        W   W &       // row 6
+                      // row 7
+             #        // row 8
+      W   W           // row 9
+      WPPPW           // row 10
+      WPPPW           // row 11
+      WPPPW &         // row 12
+      WPPPW      *    // row 13
+      WWWWW           // row 14
+data/music/loop5.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+18  // number of epidemics
+20  // max number of microbes per epidemic
+M-MM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+SMMMMMMM*  // epidemic 3
+SSSM-SSSM*  // epidemic 4
+SSSSSMMMN*  // epidemic 5
+SBMNSMNM*  // epidemic 6
+MMMMMMMMMMM*  // epidemic 7
+SSSSSSSSSSS*  // epidemic 8
+BMMMMNN--*  // epidemic 9
+MMMMMMMMMMM*  // epidemic 10
+SSSSSSSSSSS*  // epidemic 11
+BBMMMMNN--*  // epidemic 12
+MMMMMMMMMMM*  // epidemic 13
+SSSSSSSSSSS*  // epidemic 14
+BBBMMMMNN--*  // epidemic 15
+MMMMMMMMMMM*  // epidemic 16
+SSSSSSSSSSS*  // epidemic 17
+BBBMMMMNN--*  // epidemic 18

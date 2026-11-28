@@ -1,0 +1,39 @@
+Microbe Maze
+200  // initial energy
+10  // number of lives
+9  // number of rows
+15  // number of columns
+    WW    W       // row 1
+    W  W  WW *    // row 2
+    W WW WW       // row 3
+    W  W  W WWW   // row 4
+    WW WW W       // row 5
+    W  W  WWWW    // row 6
+    W WW WW       // row 7
+ E  W  W  W       // row 8
+       W          // row 9
+data/music/loop8.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+17   // number of epidemics
+30  // max number of microbes per epidemic
+MMM-MMM*  // epidemic 1
+MM-MMM-SMM*  // epidemic 2
+BBMMMMMNNMMMNN*  // epidemic 51
+UUUUUUUUUUU*  // epidemic 52
+BBSSSSS*  // epidemic 53
+ffffffffFFF*  // epidemic 54
+MMMMMMMMMMM*  // epidemic 55
+SSSSSSSSSSS*  // epidemic 56
+ooooooooooo*  // epidemic 57
+oOoOoOoOoOOO*  // epidemic 58
+MMMMMNNMMMNN*  // epidemic 59
+UUUUUUUUUUU*  // epidemic 60
+BBSSSSS-----*  // epidemic 61
+ffffffffFFF-*  // epidemic 62
+MMMMMMMMMMM--*  // epidemic 63
+SSSSSSSSSSS--*  // epidemic 64
+ooooooooooo---*  // epidemic 65

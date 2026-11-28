@@ -1,0 +1,56 @@
+CircuitCo madness
+200  // initial energy
+5  // number of lives
+13  // number of rows
+19  // number of columns
+        .. . .        // row 1
+        ... *.        // row 2
+    ..  .....         // row 3
+        .PP           // row 4
+ E     PPP.    *      // row 5
+       ...            // row 6
+..    ....  ..    .   // row 7
+...  ....  . . .  .   // row 8
+.    ....  ..  . .*   // row 9
+      ............    // row 10
+       ..   ..   ..   // row 11
+       ...            // row 12
+       ...            // row 13
+data/music/loop13.ogg
+data/sounds/
+data/pandora-tiles.png
+data/pandora-bg.png
+data/pandora-enemies.dat
+data/pandora-techtree.dat
+30  // number of epidemics
+10  // max number of microbes per epidemic
+FFFF-FFFF*  // epidemic 1
+FFFH-FFFH*  // epidemic 2
+FFHFFFHFF*  // epidemic 3
+FFHFFFG-*  // epidemic 4
+FFHFFGFFG*  // epidemic 5
+FFFFFFFFF*  // epidemic 6
+FHGHFGHHG*  // epidemic 7
+HGHGHGHG*  // epidemic 8
+FFFFFFFF*  // epidemic 9
+FFFFFFFFF*  // epidemic 10
+HFHHFHHGHF  // epidemic 11
+HFHFFFHGFF  // epidemic 12
+HFHFFFGGHF  // epidemic 13
+HFHHFHGGHF  // epidemic 14
+GFGGGFGGFF  // epidemic 15
+GGFGFFGGHF  // epidemic 16
+GGFGFFGGHF  // epidemic 17
+GGFFFGFGFF  // epidemic 18
+HHFHHFHGHF  // epidemic 19
+HHHHHHHFHF  // epidemic 20
+HHFHFHFGFF  // epidemic 21
+HHHHHHFGHF  // epidemic 22
+GGGFGFGGFF  // epidemic 23
+HFHFHHHGHF  // epidemic 24
+FGFGGFGGFF  // epidemic 25
+HFHHFHFGHF  // epidemic 26
+GGGFGFGGHF  // epidemic 27
+HHFHHFHGFF  // epidemic 28
+FGGFGGFGHF  // epidemic 29
+GGFGFFGFGF  // epidemic 30

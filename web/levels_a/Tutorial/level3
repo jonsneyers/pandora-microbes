@@ -1,0 +1,31 @@
+Behind the membrane: watch out for viruses!
+100 // initial gold
+10   // nb lives
+9  // rows
+13  // columns
+             
+ E    ....   
+      ...    
+     ...     
+     ... *   
+     ...     
+      ...    
+ E    ....   
+             
+data/music/loop2.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree-03.dat
+9  // number of waves
+20  // max number of enemies per wave
+M-M-MM-MMM*
+MM-MMM-MMMM*
+MMMMMMMMMMMMM*
+MMMo--MMMN--*
+MN-oN-N-*
+oMoMoMoMoMoM*
+MoMoMoMoMoMo*
+oooooooooooO--*
+ooO-ooO-OONN*

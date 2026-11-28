@@ -1,0 +1,818 @@
+37 // nb of things described here
+TNF*  // initial buildables
+WE*.#!$%&'P  // level design buildables
+    // representation
+Bloodstream
+You can build	your units here.
+0 // hp (only for towers)
+1 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+#    // representation
+Microbe path
+You cannot build	any units here.
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+$    // representation
+Protecting wall
+This wall protects	against microbe attacks.
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+1 0 -------------------- // blocks microbe attacks, blocks tower attacks
+!    // representation
+Microbe no-go
+You can build here	but microbes cannot go here.
+0 // hp (only for towers)
+1 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+%    // representation
+Blocking wall
+Protects microbes	against your attacks.
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+0 1 -------------------- // blocks microbe attacks, blocks tower attacks
+&    // representation
+Solid Wall
+Blocks all attacks
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+1 1 -------------------- // blocks microbe attacks, blocks tower attacks
+'    // representation
+Microbe safe path
+You cannot damage	microbes here.
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+0 1 -------------------- // blocks microbe attacks, blocks tower attacks
+W    // representation
+Cell wall
+No microbe can pass.
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+E    // representation
+Infected area
+Microbes grow here.
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+*    // representation
+Living cells left
+You lose when all	your cells are dead.
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+.    // representation
+Membrane
+Bacteria cannot pass,	but viruses can pass.
+0 // hp (only for towers)
+0 // can build
+0 // can walk
+1 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+0 // square of range
+0 // dmg
+0 // cost
+0 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+P    // representation
+Poison
+Damages anything:	nearby microbes, but also	any units built adjacently.
+0 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+0 // is tower
+0 // can upgrade
+*  // upgrade to
+1 // square of range
+5 // dmg
+0 // cost
+0 // sell value
+1 // shooting speed
+-1 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+-------------------- // reserved line
+B    // representation
+Obstacle
+Blocks all microbes
+5000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+D*  // upgrade to
+0 // square of range
+0 // dmg
+50 // cost
+30 // sell value
+20 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+5 // regenerate (at shooting speed)
+-------------------- // reserved line
+F    // representation
+Small Obstacle
+Blocks bacteria,	but not viruses
+2000 // hp (only for towers)
+0 // can build
+0 // can walk
+1 // can swim
+1 // is tower
+1 // can upgrade
+B*  // upgrade to
+0 // square of range
+0 // dmg
+25 // cost
+10 // sell value
+0 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+D    // representation
+Big Obstacle
+Blocks microbes and	protects against attacks
+8000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+K*  // upgrade to
+0 // square of range
+0 // dmg
+80 // cost
+70 // sell value
+10 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+5 // regenerate (at shooting speed)
+1 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+T    // representation
+Myeloid progenitor
+Very versatile unit, can	specialize in many ways
+800 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+UCR* // upgrade to
+5 // square of range
+2 // dmg
+40 // cost
+20 // sell value
+16 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+U    // representation
+Myeloblast
+Specializes into	attackers and boosters
+1500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+bayV*  // upgrade to
+7 // square of range
+4 // dmg
+60 // cost
+50 // sell value
+13 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+V    // representation
+Monocyte
+Does medium damage	and minor boosting
+2500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+XJ*  // upgrade to
+10 // square of range
+6 // dmg
+100 // cost
+100 // sell value
+11 // shooting speed
+0 // healing
+0 // slowing
+0.1 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+X    // representation
+Macrophage
+Boosts surrounding cells
+4000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+5 // square of range
+12 // dmg
+300 // cost
+250 // sell value
+10 // shooting speed
+0 // healing
+0 // slowing
+0.3 // boosting
+0 // bonus
+6 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+y    // representation
+E. myelocyte
+Big range, targets	only the big microbes
+1500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+Y*  // upgrade to
+18 // square of range
+8 // dmg
+100 // cost
+125 // sell value
+40 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 200 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+Y    // representation
+Eosinophil
+Big range,	big microbes
+2500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+22 // square of range
+10 // dmg
+200 // cost
+225 // sell value
+35 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 150 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+C    // representation
+Mast cell
+Heals surrounding cells
+1500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+G*  // upgrade to
+2 // square of range
+0 // dmg
+100 // cost
+50 // sell value
+25 // shooting speed
+2 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+G    // representation
+Big Mast cell
+Heals surrounding cells	and regenerates
+3500 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+5 // square of range
+0 // dmg
+200 // cost
+150 // sell value
+20 // shooting speed
+4 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+5 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+a    // representation
+N. myelocyte
+Targets only bacteria
+2500 // hp (only for towers)
+0 // can build
+-1 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+8 // square of range
+12 // dmg
+80 // cost
+115 // sell value
+1 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+b    // representation
+B. myelocyte
+Allergic inflammation	(hurts nearby units)
+2000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+4 // square of range
+12 // dmg
+60 // cost
+100 // sell value
+12 // shooting speed
+-1 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+H    // representation
+Megakaryocyte
+Slows down	all microbes
+8000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+I* // upgrade to
+10 // square of range
+5 // dmg
+150 // cost
+225 // sell value
+1 // shooting speed
+0 // healing
+2.5 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+I    // representation
+Thrombocytes
+Fragile platelets	(can multi-target)
+300 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+* // upgrade to
+14 // square of range
+2 // dmg
+150 // cost
+300 // sell value
+1 // shooting speed
+0 // healing
+5 // slowing
+0 // boosting
+0 // bonus
+6 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+J    // representation
+Dendritic cells
+Strange things
+2000 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+12 // square of range
+5 // dmg
+150 // cost
+200 // sell value
+12 // shooting speed
+1 // healing
+0 // slowing
+0.05 // boosting
+0 // bonus
+6 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0.003 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+R    // representation
+Megakaryoblast
+Slows down	bacteria only
+2000 // hp (only for towers)
+0 // can build
+-1 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+Q*  // upgrade to
+6 // square of range
+3 // dmg
+75 // cost
+75 // sell value
+1 // shooting speed
+0 // healing
+1.5 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+Q    // representation
+Promegakaryocyte
+Slows down	viruses only
+5000 // hp (only for towers)
+0 // can build
+0 // can walk
+-1 // can swim
+1 // is tower
+1 // can upgrade
+H*  // upgrade to
+8 // square of range
+4 // dmg
+100 // cost
+125 // sell value
+1 // shooting speed
+0 // healing
+2 // slowing
+0 // boosting
+0 // bonus
+4 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+N    // representation
+Lymphoblast
+Short range	microbe killer
+800 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+MJ* // upgrade to
+4 // square of range
+9 // dmg
+200 // cost
+100 // sell value
+4 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+M    // representation
+Prolymphocyte
+Does heavy damage
+2000 // hp (only for towers)
+0 // can build
+0 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+* // upgrade to
+5 // square of range
+10 // dmg
+50 // cost
+125 // sell value
+3 // shooting speed
+0 // healing
+1.25 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+L    // representation
+Lymphocyte
+Natural Killer Cell	(viruses only)
+5000 // hp (only for towers)
+0 // can build
+0 // can walk
+-1 // can swim
+1 // is tower
+0 // can upgrade
+* // upgrade to
+6 // square of range
+25 // dmg
+300 // cost
+275 // sell value
+1 // shooting speed
+0 // healing
+1.75 // slowing
+0 // boosting
+0 // bonus
+6 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+K    // representation
+Lysozyme
+Slightly damages bacteria
+9000 // hp (only for towers)
+0 // can build
+-1 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+5 // square of range
+4 // dmg
+150 // cost
+150 // sell value
+10 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+0 // max mode
+20 // regenerate (at shooting speed)
+1 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+O    // representation
+Reticulocyte
+Attracts microbes
+3000 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+1 // is tower
+1 // can upgrade
+S*  // upgrade to
+3 // square of range
+2 // dmg
+100 // cost
+50 // sell value
+19 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+1 // bonus
+1 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+S    // representation
+Erythrocyte
+Attracts microbes	and regenerates
+5000 // hp (only for towers)
+0 // can build
+1 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+4 // square of range
+4 // dmg
+200 // cost
+150 // sell value
+17 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+1 // bonus
+6 // max mode
+25 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+A    // representation
+Neutrophil
+Major damage	to bacteria
+3500 // hp (only for towers)
+0 // can build
+-1 // can walk
+0 // can swim
+1 // is tower
+0 // can upgrade
+*  // upgrade to
+10 // square of range
+14 // dmg
+120 // cost
+175 // sell value
+1 // shooting speed
+0 // healing
+0 // slowing
+0 // boosting
+0 // bonus
+5 // max mode
+0 // regenerate (at shooting speed)
+0 0 0 0 0 // blocks microbe attacks, blocks tower attacks, min target maxhp, memory, expfactor
+

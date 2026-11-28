@@ -1,0 +1,41 @@
+No it is not
+75  // initial energy
+5  // number of lives
+13  // number of rows
+13  // number of columns
+%''             // row 1
+%E''            // row 2
+''E''           // row 3
+ W'##W          // row 4
+  W#E#W         // row 5
+   W#E#W        // row 6
+    W#E#W       // row 7
+     W#E#W      // row 8
+      .#E.      // row 9
+       ...      // row 10
+                // row 11
+                // row 12
+            *   // row 13
+data/music/loop6.mp3
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+15  // number of epidemics
+20  // max number of microbes per epidemic
+M----M--MMM----S---S  // epidemic 1
+SMMSMMMMMM*  // epidemic 2
+MNMNMN*  // epidemic 3
+SSSSSS*  // epidemic 4
+ooBooo*  // epidemic 5
+MMSSMMSS*  // epidemic 6
+MOMOMO*  // epidemic 7
+SMSMSM---*  // epidemic 8
+MMMMMM*  // epidemic 9
+SSSSSS*  // epidemic 10
+-f-f-f*  // epidemic 11
+-F-F-F*  // epidemic 12
+F-F-F-*  // epidemic 13
+UBUBUB*  // epidemic 14
+UFUFUF*  // epidemic 15

@@ -1,0 +1,56 @@
+Poison Lock 2
+200  // initial energy
+10  // number of lives
+13  // number of rows
+19  // number of columns
+*P                E   // row 1
+PP        $$$$$$$$$   // row 2
+                      // row 3
+                      // row 4
+                      // row 5
+                      // row 6
+ W               .    // row 7
+ W       *       .    // row 8
+ W               .    // row 9
+ W               .    // row 10
+ W               .    // row 11
+ W               .    // row 12
+EW  *    *   *   .E   // row 13
+data/music/loop16.ogg
+data/sounds/
+data/tiles.png
+data/bg.png
+data/enemies.dat
+data/techtree.dat
+30  // number of epidemics
+20  // max number of microbes per epidemic
+SSSSSSSSSSSSSSSSSSSS  // epidemic 1
+MM-MM-MM-XX*  // epidemic 2
+MM-XM-XX-XN*  // epidemic 3
+UM-MU-UM-MN*  // epidemic 4
+UU-UU-UU-UZ*  // epidemic 5
+SSSSSSSSSSSZZZZ*  // epidemic 6
+UUBUUMNUUB*  // epidemic 7
+MMMMMMMMMMNN*  // epidemic 8
+SSSSMMMooo*  // epidemic 9
+MMooMMooMoMoMo*  // epidemic 10
+ooooooOoOoO*  // epidemic 11
+SSSSSSSSSZZSSZZ*  // epidemic 12
+UUBUUMNUUB*  // epidemic 13
+MMXMMXMXXMXXNN*  // epidemic 14
+SSSSMMMXoooYY*  // epidemic 15
+MMXooYMMooMoMoYMoY*  // epidemic 16
+oooYoooYOoOoOYY*  // epidemic 17
+MMXooMMffMMfff*  // epidemic 18
+UUUUSSSSZZffff*  // epidemic 19
+UUUUBBBUUU*  // epidemic 20
+ooooooOoOoO*  // epidemic 21
+MMXooMMffMMfff*  // epidemic 22
+UUUUSSSSZZffff*  // epidemic 23
+UUUUBBB--UUU*  // epidemic 24
+SSSSSSZZffffFF-*  // epidemic 25
+fffffFFFBBXYZ--*  // epidemic 26
+oooYoooOoOoOYY*  // epidemic 27
+MMooYMMffMMfff*  // epidemic 28
+UUUUSSSSZZfffFF*  // epidemic 29
+MMZZXXNNUUBBoOYfFF*  // epidemic 30
