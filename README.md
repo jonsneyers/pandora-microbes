@@ -9,6 +9,8 @@ Originally written in 2012–2013 for the [OpenPandora](https://en.wikipedia.org
 handheld, and entered in the DragonBox Coding Competition 2012/13. The background music consists of loops I recorded on
 a Roland FP-7F digital piano.
 
+More about the Pandora and these games: [Reopening Pandora’s box](https://sneyers.info/mock/en/pandora/), on my blog.
+
 ## What's in here
 
 - [`original/`](original/): the original game as released for the Pandora (C++, SDL 1.2), with the code written by hand by me,
